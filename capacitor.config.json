@@ -1,0 +1,23 @@
+{
+  "appId": "com.pasraman.aksarabali",
+  "appName": "Pasraman Aksara Bali",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#1A0F0A",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#2B1810",
+      "overlaysWebView": false
+    }
+  }
+}

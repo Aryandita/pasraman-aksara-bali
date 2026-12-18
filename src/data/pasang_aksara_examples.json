@@ -1,0 +1,60 @@
+{
+  "source": "https://id.scribd.com/document/999648220/Pedoman-Pasang-Aks-Bali-Pasamuhan-Agung-2023-1",
+  "examples": [
+    {
+      "latin": "Sampi",
+      "aksara": "ᬲᬫ᭄ᬧᬶ",
+      "topic": "Gempelan Pa",
+      "section": "§2.2.1, hlm. 23",
+      "catalogId": "gempelan_pa"
+    },
+    {
+      "latin": "Gangga",
+      "aksara": "ᬕᬗ᭄ᬕ",
+      "topic": "Gantungan Ga setelah Nga",
+      "section": "§2.2.1, hlm. 19",
+      "catalogId": "gantungan_ga"
+    },
+    {
+      "latin": "Cihna",
+      "aksara": "ᬘᬶᬳ᭄ᬦ",
+      "topic": "Gantungan Na setelah Ha",
+      "section": "§2.2.1, hlm. 21",
+      "catalogId": "gantungan_na"
+    },
+    {
+      "latin": "Pucung",
+      "aksara": "ᬧᬸᬘᬸᬂ",
+      "topic": "Cecek",
+      "section": "§2.2.1, hlm. 18",
+      "catalogId": "cecek"
+    },
+    {
+      "latin": "Sekar",
+      "aksara": "ᬲᭂᬓᬃ",
+      "topic": "Pepet dan Surang",
+      "section": "§2.2.1, hlm. 20",
+      "catalogId": "surang"
+    },
+    {
+      "latin": "Umah",
+      "aksara": "ᬳᬸᬫᬄ",
+      "topic": "Bisah",
+      "section": "§2.2.1, hlm. 20",
+      "catalogId": "bisah"
+    },
+    {
+      "latin": "Budal",
+      "aksara": "ᬩᬸᬤᬮ᭄",
+      "topic": "Adeg-adeg di akhir kata",
+      "section": "§2.2.1, hlm. 21",
+      "catalogId": "adeg_adeg"
+    },
+    {
+      "latin": "Bapa 2026",
+      "aksara": "ᬩᬧ ᭞᭒᭐᭒᭖᭞",
+      "topic": "Carik Siki",
+      "section": "§2.2.3, hlm. 33–34 (contoh penerapan kaidah)"
+    }
+  ]
+}

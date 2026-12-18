@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pasraman Aksara Bali</string>
+    <string name="title_activity_main">Pasraman Aksara Bali</string>
+    <string name="package_name">com.pasraman.aksarabali</string>
+    <string name="custom_url_scheme">com.pasraman.aksarabali</string>
+</resources>

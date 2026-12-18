@@ -1,0 +1,187 @@
+@font-face {
+  font-family: 'Noto Sans Balinese Local';
+  src: url('./assets/NotoSansBalinese-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Authentic Lontar Bali Theme Tokens */
+  --lontar-parchment: #F5EEDB;
+  --lontar-carbon: #1E1711;
+  --lontar-palm: #8C7A5B;
+  --lontar-terracotta: #A8432A;
+
+  /* Palet Warna Lontar Tradisional & Modern */
+  --bg-primary: #fbf7ee;
+  --bg-card: #ffffff;
+  --bg-card-secondary: #f4ecdc;
+  --bg-dark-accent: #2b1810;
+  --bg-elevated: #ffffff;
+
+  --color-primary: #8b4513;
+  --color-primary-dark: #67310a;
+  --color-primary-light: #ab5e25;
+  --color-gold: #c98a0c;
+  --color-gold-light: #fef3c7;
+  --color-gold-border: #f59e0b;
+  --color-accent: #a33b20;
+
+  --text-primary: #23160e;
+  --text-secondary: #6e584a;
+  --text-muted: #9c8270;
+  --text-on-dark: #fcf9f2;
+
+  --border-light: #eadfcc;
+  --border-subtle: #f0e6d6;
+  --border-focus: #c98a0c;
+
+  --status-success: #1b7a42;
+  --status-success-bg: #e6f4ea;
+  --status-danger: #bd271e;
+  --status-danger-bg: #fce8e6;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 2px 6px rgba(43, 24, 16, 0.05);
+  --shadow-md: 0 4px 14px rgba(43, 24, 16, 0.08);
+  --shadow-lg: 0 10px 25px rgba(43, 24, 16, 0.12);
+  --shadow-glow: 0 0 16px rgba(201, 138, 12, 0.25);
+
+  --font-balinese: 'Noto Sans Balinese Local', 'Noto Sans Balinese', 'Bali Simbar', 'Vissnu', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --transition-smooth: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dark theme overrides */
+[data-theme='dark'] {
+  --bg-primary: #17100b;
+  --bg-card: #241912;
+  --bg-card-secondary: #2f2118;
+  --bg-dark-accent: #110b07;
+  --bg-elevated: #2b1d15;
+
+  --color-primary: #d4803d;
+  --color-primary-dark: #9e5318;
+  --color-primary-light: #f19f5d;
+  --color-gold: #e5a420;
+  --color-gold-light: #3d2b09;
+  --color-gold-border: #92670e;
+
+  --text-primary: #fbf5ea;
+  --text-secondary: #d1bdae;
+  --text-muted: #9e8979;
+  --text-on-dark: #fcf9f2;
+
+  --border-light: #3f2d22;
+  --border-subtle: #2f2118;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  background-color: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Tipografi Aksara Bali Khusus - Dukungan ligatur dan anti-tofu */
+.aksara-glyph {
+  font-family: var(--font-balinese) !important;
+  font-weight: 600;
+  line-height: 1.25;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "liga" 1, "ccmp" 1;
+  display: inline-block;
+}
+
+/* Tombol Aksesibel Minimal 44px */
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  touch-action: manipulation;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Scrollbar rapi untuk semua wadah */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-card-secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+
+/* Responsive Desktop Unlocking */
+@media (min-width: 768px) {
+  body {
+    justify-content: stretch;
+  }
+
+  #root {
+    max-width: 100%;
+    min-height: 100vh;
+    box-shadow: none;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+

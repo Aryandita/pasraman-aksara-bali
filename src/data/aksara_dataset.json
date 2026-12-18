@@ -1,0 +1,1309 @@
+{
+  "version": "1.2.0",
+  "name": "Cakepan Aksara Bali Jangkep",
+  "beginnerGuides": [
+    {
+      "step": 1,
+      "judul": "Aksara Bali Punika Kecap Suara (Silabis)",
+      "ringkasan": "Ring aksara Latin, huruf 'K' patut kawewehin 'A' mangda masuara 'KA'. Ring Aksara Bali, awiji aksara sampun jangkep masuara akecap nganggen suara 'a'.",
+      "ilustrasi": {
+        "latin": "K + A = 2 Huruf",
+        "bali": "ᬓ (Ka) = 1 Aksara"
+      },
+      "tips": "Rikala nyuryanin aksara ᬭ, Semeton nenten ngwacen 'R', nanging langsung masuara 'Ra'."
+    },
+    {
+      "step": 2,
+      "judul": "Angga Reringgitan Aksara (Ulun, Awak, Bitis)",
+      "ringkasan": "Aksara Bali kawangun antuk tigang angga utama sane nyihnayangangga sarira manusa.",
+      "poin": [
+        "Ulun (Prabu/Sirah): Lengkungan mahkota ring baduur aksara",
+        "Awak (Angga Tengah): Lekukan bunder ring tengah aksara",
+        "Bitis (Cokor/Ikuh): Tarikan garis jegeg panyangga ring sor"
+      ],
+      "tips": "Nlatarang reringgitan Ulun ring baduur ngawantu Semeton minayang aksara sane mirib sakadi Ha (ᬳ) miwah Sa (ᬲ)."
+    },
+    {
+      "step": 3,
+      "judul": "Punapi Mawinan Wenten Gantungan & Gempelan?",
+      "ringkasan": "Sabilang aksara dasar sampun madaging suara 'a'. Rikala nyurat kalih konsonan maturut-turut (upami kecap 'Kna'), suara 'a' ring aksara kapertama patut kapademang.",
+      "solusi": "Aksara kapertama kasurat sakadi biasa dados Aksara Induk (Ka), raris konsonan kaping kalih magentos rupa dados Gantungan (Na) sane magantung ring sornyane.",
+      "pengecualian": "Ring aksara dasar Wreastra, Sa miwah Pa madue wangun Gempelan sane ngempel ring aksara induk."
+    },
+    {
+      "step": 4,
+      "judul": "Pangangge: Ngentosin Suara Vokal & Tengenan",
+      "ringkasan": "Anggen ngentosin suara dasar 'a' dados suara vokal tiosan, kaanggen ceciren Pangangge Suara.",
+      "daftarVokal": [
+        {
+          "tanda": "Ulu (suara i)",
+          "letak": "Baduur",
+          "contoh": "ᬓᬶ (Ki)"
+        },
+        {
+          "tanda": "Suku (suara u)",
+          "letak": "Beten",
+          "contoh": "ᬓᬸ (Ku)"
+        },
+        {
+          "tanda": "Taling (suara e)",
+          "letak": "Kiwa",
+          "contoh": "ᬓᬾ (Ke)"
+        },
+        {
+          "tanda": "Taling Tedung (suara o)",
+          "letak": "Kiwa & Tengen",
+          "contoh": "ᬓᭀ (Ko)"
+        },
+        {
+          "tanda": "Pepet (suara ě)",
+          "letak": "Baduur",
+          "contoh": "ᬓᭂ (Kě)"
+        }
+      ],
+      "tengenan": "Pangangge Tengenan (panyineb kecap): Surang (-r), Cecek (-ng), Bisah (-h), miwah Adeg-adeg (pamadem suara ring pungkuran)."
+    },
+    {
+      "step": 5,
+      "judul": "Uger-Uger Nyurat Angka Bali",
+      "ringkasan": "Reringgitan Angka Bali mirib pisan sareng makudang-kudang aksara Wreastra. Punika mawinan, angka Bali ring kalimat patut kahapit antuk Carik Siki (᭞ … ᭞) mangda tatas kawacen angka.",
+      "contohPenulisan": "᭞᭒᭐᭒᭖᭞ kawacen Warsa 2026",
+      "tips": "Yening nenten kahapit antuk carik, angka 1 (᭑) sering kaliru antuk aksara Ya (ᬬ), miwah angka 4 (᭔) mirib sareng aksara Ba (ᬩ)."
+    }
+  ],
+  "angkaBali": [
+    {
+      "id": "angka_0",
+      "angka": 0,
+      "nama": "Bindu (Windu / 0)",
+      "ttsText": "Bindu",
+      "unicode": "᭐",
+      "hex": "U+1B50",
+      "deskripsi": "Angka nol (windu) ring tata wilangan Bali, marupa bunder alit nyihnayang sunya.",
+      "contoh": "᭞᭑᭐᭞ (Dasa / 10)",
+      "latin": "0"
+    },
+    {
+      "id": "angka_1",
+      "angka": 1,
+      "nama": "Siki / Besik (1)",
+      "ttsText": "Siki",
+      "unicode": "᭑",
+      "hex": "U+1B51",
+      "deskripsi": "Wilangan siki. Reringgitannyane malengkung ka tengen mirib aksara Ya alit.",
+      "contoh": "᭞᭑᭞ (Siki / 1)",
+      "latin": "1"
+    },
+    {
+      "id": "angka_2",
+      "angka": 2,
+      "nama": "Kalih / Dua (2)",
+      "ttsText": "Kalih",
+      "unicode": "᭒",
+      "hex": "U+1B52",
+      "deskripsi": "Wilangan kalih, madue lengkungan ombak ring baduur miwah ikuh ring sor.",
+      "contoh": "᭞᭒᭞ (Kalih / 2)",
+      "latin": "2"
+    },
+    {
+      "id": "angka_3",
+      "angka": 3,
+      "nama": "Tiga / Telu (3)",
+      "ttsText": "Tiga",
+      "unicode": "᭓",
+      "hex": "U+1B53",
+      "deskripsi": "Wilangan tiga, malengkung alus mamargi ka tengen.",
+      "contoh": "᭞᭓᭞ (Tiga / 3)",
+      "latin": "3"
+    },
+    {
+      "id": "angka_4",
+      "angka": 4,
+      "nama": "Papat (4)",
+      "ttsText": "Papat",
+      "unicode": "᭔",
+      "hex": "U+1B54",
+      "deskripsi": "Wilangan papat. Rupannyane mirib sareng aksara Ba, mawinan ring kalimat patut kahapit Carik Siki.",
+      "contoh": "᭞᭔᭞ (Papat / 4)",
+      "latin": "4"
+    },
+    {
+      "id": "angka_5",
+      "angka": 5,
+      "nama": "Lima (5)",
+      "ttsText": "Lima",
+      "unicode": "᭕",
+      "hex": "U+1B55",
+      "deskripsi": "Wilangan lima ring sasuratan lontar Bali, madue ikuh malجنگ ka sor.",
+      "contoh": "᭞᭕᭞ (Lima / 5)",
+      "latin": "5"
+    },
+    {
+      "id": "angka_6",
+      "angka": 6,
+      "nama": "Enem / Nem (6)",
+      "ttsText": "Enem",
+      "unicode": "᭖",
+      "hex": "U+1B56",
+      "deskripsi": "Wilangan enem, marupa lengkungan malilit turun ka tengen.",
+      "contoh": "᭞᭖᭞ (Enem / 6)",
+      "latin": "6"
+    },
+    {
+      "id": "angka_7",
+      "angka": 7,
+      "nama": "Pitu (7)",
+      "ttsText": "Pitu",
+      "unicode": "᭗",
+      "hex": "U+1B57",
+      "deskripsi": "Wilangan pitu, madue ulun lengkung miwah bitis jegeg.",
+      "contoh": "᭞᭗᭞ (Pitu / 7)",
+      "latin": "7"
+    },
+    {
+      "id": "angka_8",
+      "angka": 8,
+      "nama": "Kutus (8)",
+      "ttsText": "Kutus",
+      "unicode": "᭘",
+      "hex": "U+1B58",
+      "deskripsi": "Wilangan kutus ring tata sasuratan wilangan Bali.",
+      "contoh": "᭞᭘᭞ (Kutus / 8)",
+      "latin": "8"
+    },
+    {
+      "id": "angka_9",
+      "angka": 9,
+      "nama": "Sia / Sanga (9)",
+      "ttsText": "Sia",
+      "unicode": "᭙",
+      "hex": "U+1B59",
+      "deskripsi": "Wilangan sia utawi sanga, marupa kurva malengkung munggah.",
+      "contoh": "᭞᭙᭞ (Sia / 9)",
+      "latin": "9"
+    }
+  ],
+  "sentenceChallenges": [
+    {
+      "id": "sent_1",
+      "latin": "Om Swastyastu",
+      "arti": "Mogi mangguh karahayuan miwah kasukertan saking asung kerta wara nugraha Ida Sang Hyang Widhi",
+      "aksaraFull": "ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ",
+      "level": "Madia",
+      "xp": 80,
+      "tiles": [
+        {
+          "id": "t1_1",
+          "glyph": "ᬒᬁ",
+          "label": "Om",
+          "order": 0
+        },
+        {
+          "id": "t1_2",
+          "glyph": "ᬲ᭄ᬯ",
+          "label": "Swa",
+          "order": 1
+        },
+        {
+          "id": "t1_3",
+          "glyph": "ᬲ᭄ᬢ᭄ᬬ",
+          "label": "Stya",
+          "order": 2
+        },
+        {
+          "id": "t1_4",
+          "glyph": "ᬲ᭄ᬢᬸ",
+          "label": "Stu",
+          "order": 3
+        }
+      ],
+      "distractors": [
+        {
+          "id": "d1_1",
+          "glyph": "ᬲᬯ",
+          "label": "Sawa"
+        },
+        {
+          "id": "d1_2",
+          "glyph": "ᬢᬸ",
+          "label": "Tu"
+        }
+      ],
+      "kaidahInfo": "Nganggen Omkara (ᬒᬁ), gantungan Wa (᭄ᬯ), gantungan Ta madaging Nania Ya (᭄ᬢ᭄ᬬ), miwah gantungan Ta masuku (᭄ᬢᬸ)."
+    },
+    {
+      "id": "sent_2",
+      "latin": "Matur Suksma",
+      "arti": "Ngaturang parama suksma saking manah sane suci nirmala",
+      "aksaraFull": "ᬫᬢᬸᬃ ᬲᬸᬓ᭄ᬲ᭄ᬫ",
+      "level": "Kawitan",
+      "xp": 70,
+      "tiles": [
+        {
+          "id": "t2_1",
+          "glyph": "ᬫ",
+          "label": "Ma",
+          "order": 0
+        },
+        {
+          "id": "t2_2",
+          "glyph": "ᬢᬸᬃ",
+          "label": "Tur",
+          "order": 1
+        },
+        {
+          "id": "t2_3",
+          "glyph": "ᬲᬸ",
+          "label": "Su",
+          "order": 2
+        },
+        {
+          "id": "t2_4",
+          "glyph": "ᬓ᭄ᬲ᭄ᬫ",
+          "label": "Ksma",
+          "order": 3
+        }
+      ],
+      "distractors": [
+        {
+          "id": "d2_1",
+          "glyph": "ᬫᬢ",
+          "label": "Mata"
+        },
+        {
+          "id": "d2_2",
+          "glyph": "ᬲᬫ",
+          "label": "Sama"
+        }
+      ],
+      "kaidahInfo": "Kruna 'Matur' nganggen Surang (ᬃ) ring baduur aksara Ta masuku (ᬢᬸ). Kruna 'Suksma' nganggen aksara Ka sane katempelan Gempelan Sa miwah Gantungan Ma (ᬓ᭄ᬲ᭄ᬫ)."
+    },
+    {
+      "id": "sent_3",
+      "latin": "Rahajeng Semeng",
+      "arti": "Pangastuti rahajeng ring galah semeng",
+      "aksaraFull": "ᬭᬳᬚᭂᬂ ᬲᭂᬫᭂᬂ",
+      "level": "Madia",
+      "xp": 85,
+      "tiles": [
+        {
+          "id": "t3_1",
+          "glyph": "ᬭ",
+          "label": "Ra",
+          "order": 0
+        },
+        {
+          "id": "t3_2",
+          "glyph": "ᬳ",
+          "label": "Ha",
+          "order": 1
+        },
+        {
+          "id": "t3_3",
+          "glyph": "ᬚᭂᬂ",
+          "label": "Jeng",
+          "order": 2
+        },
+        {
+          "id": "t3_4",
+          "glyph": "ᬲᭂ",
+          "label": "Se",
+          "order": 3
+        },
+        {
+          "id": "t3_5",
+          "glyph": "ᬫᭂᬂ",
+          "label": "Meng",
+          "order": 4
+        }
+      ],
+      "distractors": [
+        {
+          "id": "d3_1",
+          "glyph": "ᬭᬚ",
+          "label": "Raja"
+        },
+        {
+          "id": "d3_2",
+          "glyph": "ᬫᬂ",
+          "label": "Mang"
+        }
+      ],
+      "kaidahInfo": "Suara ě nganggen Pangangge Pepet (ᭂ) miwah panyineb suara -ng nganggen Cecek (ᬂ) ring baduur aksara."
+    },
+    {
+      "id": "sent_4",
+      "latin": "Tiang Malajah Aksara",
+      "arti": "Titiang sedek malajahin sastra aksara Bali",
+      "aksaraFull": "ᬢᬶᬬᬂ ᬫᬮᬚᬄ ᬅᬓ᭄ᬱᬭ",
+      "level": "Utama",
+      "xp": 100,
+      "tiles": [
+        {
+          "id": "t4_1",
+          "glyph": "ᬢᬶ",
+          "label": "Ti",
+          "order": 0
+        },
+        {
+          "id": "t4_2",
+          "glyph": "ᬬᬂ",
+          "label": "Yang",
+          "order": 1
+        },
+        {
+          "id": "t4_3",
+          "glyph": "ᬫ",
+          "label": "Ma",
+          "order": 2
+        },
+        {
+          "id": "t4_4",
+          "glyph": "ᬮ",
+          "label": "La",
+          "order": 3
+        },
+        {
+          "id": "t4_5",
+          "glyph": "ᬚᬄ",
+          "label": "Jah",
+          "order": 4
+        },
+        {
+          "id": "t4_6",
+          "glyph": "ᬅ",
+          "label": "A",
+          "order": 5
+        },
+        {
+          "id": "t4_7",
+          "glyph": "ᬓ᭄ᬱᬭ",
+          "label": "Ksara",
+          "order": 6
+        }
+      ],
+      "distractors": [
+        {
+          "id": "d4_1",
+          "glyph": "ᬢᬵ",
+          "label": "Taa"
+        },
+        {
+          "id": "d4_2",
+          "glyph": "ᬚᬂ",
+          "label": "Jang"
+        }
+      ],
+      "kaidahInfo": "Pangangge Ulu (ᬶ) ring Ti, Cecek ring Yang, Bisah (ᬄ) ring Jah, Aksara Akara (ᬅ), miwah pasang Ksa-Ra (ᬓ᭄ᬱᬭ)."
+    }
+  ],
+  "wreastra": [
+    {
+      "id": "ha",
+      "nama": "Ha",
+      "ttsText": "Ha",
+      "unicode": "ᬳ",
+      "hex": "U+1B33",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Wreastra kapertama. Nyihnayang suara konsonan 'h' utawi vokal dasar 'a' manut uger-uger sasuratan Bali.",
+      "contoh": [
+        {
+          "kata": "Hana",
+          "aksara": "ᬳᬦ",
+          "arti": "Wenten / maurip"
+        },
+        {
+          "kata": "Hening",
+          "aksara": "ᬳᭂᬦᬶᬂ",
+          "arti": "Ening / suci"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang lengkungan ulun alit saking kiwa baduur ka tengah",
+        "Tarik garis malengkung ka tengen ngawangun awak aksara",
+        "Sineb antuk goresan bitis jegeg ring sisi tengen tedun"
+      ],
+      "latin": "ha"
+    },
+    {
+      "id": "na",
+      "nama": "Na",
+      "ttsText": "Na",
+      "unicode": "ᬦ",
+      "hex": "U+1B26",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Wreastra kaping kalih (Na Kojong), nyihnayang suara konsonan 'n'.",
+      "contoh": [
+        {
+          "kata": "Nara",
+          "aksara": "ᬦᬭ",
+          "arti": "Manusa / jadma"
+        },
+        {
+          "kata": "Nawa",
+          "aksara": "ᬦᬯ",
+          "arti": "Sia / sanga"
+        }
+      ],
+      "urutanGoresan": [
+        "Tarik garis jegeg bawak ring sisi kiwa",
+        "Karyanang kalih lengkungan ulun kembar ring baduur",
+        "Tarik bitis tengen tedun ngantos puput"
+      ],
+      "latin": "na"
+    },
+    {
+      "id": "ca",
+      "nama": "Ca",
+      "ttsText": "Ca",
+      "unicode": "ᬘ",
+      "hex": "U+1B18",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Wreastra kaping tiga (Ca Murca), nyihnayang suara konsonan 'c'.",
+      "contoh": [
+        {
+          "kata": "Candi",
+          "aksara": "ᬘᬦ᭄ᬤᬶ",
+          "arti": "Candi / palinggih"
+        },
+        {
+          "kata": "Catur",
+          "aksara": "ᬘᬢᬸᬃ",
+          "arti": "Papat"
+        }
+      ],
+      "urutanGoresan": [
+        "Surat ulun aksara malengkung ring baduur",
+        "Tarik tedun raris karyanang awak bunder ring sor",
+        "Wewehin ikuh nyait ka sisi tengen"
+      ],
+      "latin": "ca"
+    },
+    {
+      "id": "ra",
+      "nama": "Ra",
+      "ttsText": "Ra",
+      "unicode": "ᬭ",
+      "hex": "U+1B2D",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'r'. Yening magenah dados gantungan kawastanin Guwung utawi Cakra (᭄ᬭ).",
+      "contoh": [
+        {
+          "kata": "Raja",
+          "aksara": "ᬭᬚ",
+          "arti": "Sang Prabu / паnglingsir"
+        },
+        {
+          "kata": "Rasa",
+          "aksara": "ᬭᬲ",
+          "arti": "Rasa / keneh"
+        }
+      ],
+      "urutanGoresan": [
+        "Kawitin saking kiwa beten antuk lengkungan munggah",
+        "Tarik tedun ka tengen ngawangun bucu alus"
+      ],
+      "latin": "ra"
+    },
+    {
+      "id": "ka",
+      "nama": "Ka",
+      "ttsText": "Ka",
+      "unicode": "ᬓ",
+      "hex": "U+1B13",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'k'. Madue reringgitan kampid kembar ring kiwa miwah tengen.",
+      "contoh": [
+        {
+          "kata": "Kala",
+          "aksara": "ᬓᬮ",
+          "arti": "Galah / dauh"
+        },
+        {
+          "kata": "Kawi",
+          "aksara": "ᬓᬯᬶ",
+          "arti": "Pangawi / basa sastra"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang lengkungan kampid kiwa",
+        "Tarik пусuh simpul ring tengah awak",
+        "Surat lengkungan kampid tengen sejajar"
+      ],
+      "latin": "ka"
+    },
+    {
+      "id": "da",
+      "nama": "Da",
+      "ttsText": "Da",
+      "unicode": "ᬤ",
+      "hex": "U+1B24",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Da Lindung, nyihnayang suara konsonan 'd'.",
+      "contoh": [
+        {
+          "kata": "Dasa",
+          "aksara": "ᬤᬲ",
+          "arti": "Sapuluh"
+        },
+        {
+          "kata": "Danu",
+          "aksara": "ᬤᬦᬸ",
+          "arti": "Danu / telaga ageng"
+        }
+      ],
+      "urutanGoresan": [
+        "Kawitin antuk goresan jegeg bawak saking kiwa",
+        "Karyanang tundun malengkung linggah ka tengen",
+        "Tarik bitis jegeg ring tengen sor"
+      ],
+      "latin": "da"
+    },
+    {
+      "id": "ta",
+      "nama": "Ta",
+      "ttsText": "Ta",
+      "unicode": "ᬢ",
+      "hex": "U+1B22",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 't'.",
+      "contoh": [
+        {
+          "kata": "Tapa",
+          "aksara": "ᬢᬧ",
+          "arti": "Matapa / nyuciang raga"
+        },
+        {
+          "kata": "Tirta",
+          "aksara": "ᬢᬶᬃᬢ",
+          "arti": "Toya suci"
+        }
+      ],
+      "urutanGoresan": [
+        "Surat lengkungan ulun ring sisi kiwa",
+        "Lanturang ka lekukan tengah awak",
+        "Puputang antuk lengkungan bitis tengen"
+      ],
+      "latin": "ta"
+    },
+    {
+      "id": "sa",
+      "nama": "Sa",
+      "ttsText": "Sa",
+      "unicode": "ᬲ",
+      "hex": "U+1B32",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Sa Danti, nyihnayang suara konsonan 's'. Rikala matumpuk magentos dados Gempelan Sa ring tengen.",
+      "contoh": [
+        {
+          "kata": "Sari",
+          "aksara": "ᬲᬭᬶ",
+          "arti": "Sari / sekar"
+        },
+        {
+          "kata": "Soma",
+          "aksara": "ᬲᭀᬫ",
+          "arti": "Rahina Soma (Senin)"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang ulun bunder mamahkota ring kiwa baduur",
+        "Tarik garis malengkung ka tengen sor",
+        "Wewehin bitis panyineb ring sisi tengen"
+      ],
+      "latin": "sa"
+    },
+    {
+      "id": "wa",
+      "nama": "Wa",
+      "ttsText": "Wa",
+      "unicode": "ᬯ",
+      "hex": "U+1B2F",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'w'.",
+      "contoh": [
+        {
+          "kata": "Wana",
+          "aksara": "ᬯᬦ",
+          "arti": "Alas / wana"
+        },
+        {
+          "kata": "Weda",
+          "aksara": "ᬯᬾᬤ",
+          "arti": "Pustaka suci Weda"
+        }
+      ],
+      "urutanGoresan": [
+        "Tarik garis lengkung saking kiwa sakadi cawan",
+        "Unggahang ka baduur raris lengkungang ka tengen sor"
+      ],
+      "latin": "wa"
+    },
+    {
+      "id": "la",
+      "nama": "La",
+      "ttsText": "La",
+      "unicode": "ᬮ",
+      "hex": "U+1B2E",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'l'.",
+      "contoh": [
+        {
+          "kata": "Laba",
+          "aksara": "ᬮᬩ",
+          "arti": "Paica / pikolih"
+        },
+        {
+          "kata": "Loka",
+          "aksara": "ᬮᭀᬓ",
+          "arti": "Jagat / bhuana"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang simpul ulun ring kiwa baduur",
+        "Tarik garis tedun malengkung ka tengen",
+        "Surat ombak kaping kalih ring sisi tengen"
+      ],
+      "latin": "la"
+    },
+    {
+      "id": "ma",
+      "nama": "Ma",
+      "ttsText": "Ma",
+      "unicode": "ᬫ",
+      "hex": "U+1B2B",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'm'.",
+      "contoh": [
+        {
+          "kata": "Maha",
+          "aksara": "ᬫᬳ",
+          "arti": "Ageng / luhur"
+        },
+        {
+          "kata": "Marga",
+          "aksara": "ᬫᬃᬕ",
+          "arti": "Margi / rurung"
+        }
+      ],
+      "urutanGoresan": [
+        "Surat kurva bunder ring sisi kiwa",
+        "Lanturang antuk garis simpul ring tengah",
+        "Sineb antuk kurva bitis tengen"
+      ],
+      "latin": "ma"
+    },
+    {
+      "id": "ga",
+      "nama": "Ga",
+      "ttsText": "Ga",
+      "unicode": "ᬕ",
+      "hex": "U+1B15",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'g'.",
+      "contoh": [
+        {
+          "kata": "Giri",
+          "aksara": "ᬕᬶᬭᬶ",
+          "arti": "Gunung"
+        },
+        {
+          "kata": "Guna",
+          "aksara": "ᬕᬸᬦ",
+          "arti": "Kawigunan / karma becik"
+        }
+      ],
+      "urutanGoresan": [
+        "Tarik garis malengkung ring sisi kiwa",
+        "Lanturang lengkungan baduur miwah bitis ka tengen"
+      ],
+      "latin": "ga"
+    },
+    {
+      "id": "ba",
+      "nama": "Ba",
+      "ttsText": "Ba",
+      "unicode": "ᬩ",
+      "hex": "U+1B29",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'b'.",
+      "contoh": [
+        {
+          "kata": "Bala",
+          "aksara": "ᬩᬮ",
+          "arti": "Prajurit / bayu"
+        },
+        {
+          "kata": "Bumi",
+          "aksara": "ᬩᬸᬫᬶ",
+          "arti": "Pertiwi / jagat"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang lengkungan kembar madaging simpul ring tengah awak"
+      ],
+      "latin": "ba"
+    },
+    {
+      "id": "nga",
+      "nama": "Nga",
+      "ttsText": "Nga",
+      "unicode": "ᬗ",
+      "hex": "U+1B17",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan sengau 'ng'.",
+      "contoh": [
+        {
+          "kata": "Ngaran",
+          "aksara": "ᬗᬭᬦ᭄",
+          "arti": "Wasta / parab"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang ulun maombak alit ring baduur",
+        "Tarik garis tedun malengkung ka tengen sor"
+      ],
+      "latin": "nga"
+    },
+    {
+      "id": "pa",
+      "nama": "Pa",
+      "ttsText": "Pa",
+      "unicode": "ᬧ",
+      "hex": "U+1B27",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'p'. Rikala matumpuk magentos dados Gempelan Pa ring tengen aksara induk.",
+      "contoh": [
+        {
+          "kata": "Pada",
+          "aksara": "ᬧᬤ",
+          "arti": "Pateh / cokor"
+        },
+        {
+          "kata": "Pura",
+          "aksara": "ᬧᬸᬭ",
+          "arti": "Genah suci kahyangan"
+        }
+      ],
+      "urutanGoresan": [
+        "Surat garis jegeg bawak ring kiwa",
+        "Tarik malengkung asah ka tengen",
+        "Tarik garis bitis jegeg ring sisi tengen"
+      ],
+      "latin": "pa"
+    },
+    {
+      "id": "ja",
+      "nama": "Ja",
+      "ttsText": "Ja",
+      "unicode": "ᬚ",
+      "hex": "U+1B1A",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang suara konsonan 'j'.",
+      "contoh": [
+        {
+          "kata": "Jaya",
+          "aksara": "ᬚᬬ",
+          "arti": "Labda karya / molihang"
+        },
+        {
+          "kata": "Jana",
+          "aksara": "ᬚᬦ",
+          "arti": "Jadma / manusa"
+        }
+      ],
+      "urutanGoresan": [
+        "Karyanang ombak ulun ring kiwa",
+        "Wewehin simpul malilit ring tengah",
+        "Tarik garis bitis ring sisi tengen"
+      ],
+      "latin": "ja"
+    },
+    {
+      "id": "ya",
+      "nama": "Ya",
+      "ttsText": "Ya",
+      "unicode": "ᬬ",
+      "hex": "U+1B2C",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Nyihnayang semivokal 'y'. Yening dados gantungan kawastanin Nania (᭄ᬬ).",
+      "contoh": [
+        {
+          "kata": "Yasa",
+          "aksara": "ᬬᬲ",
+          "arti": "Yasa kerti / ayah-ayahan"
+        },
+        {
+          "kata": "Yuda",
+          "aksara": "ᬬᬸᬤ",
+          "arti": "Payudan / rana"
+        }
+      ],
+      "urutanGoresan": [
+        "Surat lengkungan sakadi huruf U linggah",
+        "Tarik garis jegeg ring tengah",
+        "Sineb antuk kurva bitis tengen"
+      ],
+      "latin": "ya"
+    },
+    {
+      "id": "nya",
+      "nama": "Nya",
+      "ttsText": "Nya",
+      "unicode": "ᬜ",
+      "hex": "U+1B1C",
+      "kategori": "Aksara Wreastra",
+      "deskripsi": "Aksara Wreastra kaping plekutus (pungkuran), nyihnayang suara konsonan 'ny'.",
+      "contoh": [
+        {
+          "kata": "Nyama",
+          "aksara": "ᬜᬫ",
+          "arti": "Semeton / tugelan"
+        }
+      ],
+      "urutanGoresan": [
+        "Kawitin antuk simpul ombak kembar ring kiwa miwah tengen"
+      ],
+      "latin": "nya"
+    }
+  ],
+  "gantungan": [
+    {
+      "id": "gantungan_na",
+      "nama": "Gantungan Na",
+      "ttsText": "Gantungan Na",
+      "kombinasi": "᭄ᬦ",
+      "induk": "na",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal aksara sadurungnyane miwah nguripang suara konsonan N matumpuk.",
+      "contoh": {
+        "kata": "Cihna",
+        "aksara": "ᬘᬶᬳ᭄ᬦ"
+      },
+      "latin": "-na"
+    },
+    {
+      "id": "gantungan_ca",
+      "nama": "Gantungan Ca",
+      "ttsText": "Gantungan Ca",
+      "kombinasi": "᭄ᬘ",
+      "induk": "ca",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Nguripang suara konsonan C matumpuk (sakadi ring kruna Panca: Nya kagantungin Ca).",
+      "contoh": {
+        "kata": "Panca",
+        "aksara": "ᬧᬜ᭄ᬘ"
+      },
+      "latin": "-ca"
+    },
+    {
+      "id": "gantungan_ra_guwung",
+      "nama": "Gantungan Ra (Guwung)",
+      "ttsText": "Guwung Ra",
+      "kombinasi": "᭄ᬭ",
+      "induk": "ra",
+      "posisi": "Beten malengkung ka tengen",
+      "fungsi": "Pangangge Ardasuara Guwung/Cakra anggen nyurat gugus konsonan madaging suara R.",
+      "contoh": {
+        "kata": "Cakra",
+        "aksara": "ᬘᬓ᭄ᬭ"
+      },
+      "latin": "-ra"
+    },
+    {
+      "id": "gantungan_ka",
+      "nama": "Gantungan Ka",
+      "ttsText": "Gantungan Ka",
+      "kombinasi": "᭄ᬓ",
+      "induk": "ka",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Nguripang suara konsonan K matumpuk.",
+      "contoh": {
+        "kata": "Sangka",
+        "aksara": "ᬲᬗ᭄ᬓ"
+      },
+      "latin": "-ka"
+    },
+    {
+      "id": "gantungan_da",
+      "nama": "Gantungan Da",
+      "ttsText": "Gantungan Da",
+      "kombinasi": "᭄ᬤ",
+      "induk": "da",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Nguripang suara konsonan D matumpuk.",
+      "contoh": {
+        "kata": "Ganda",
+        "aksara": "ᬕᬦ᭄ᬤ"
+      },
+      "latin": "-da"
+    },
+    {
+      "id": "gantungan_ta",
+      "nama": "Gantungan Ta",
+      "ttsText": "Gantungan Ta",
+      "kombinasi": "᭄ᬢ",
+      "induk": "ta",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Nguripang suara konsonan T matumpuk.",
+      "contoh": {
+        "kata": "Bakti",
+        "aksara": "ᬩᬓ᭄ᬢᬶ"
+      },
+      "latin": "-ta"
+    },
+    {
+      "id": "gantungan_wa",
+      "nama": "Gantungan Wa (Suku Kembung)",
+      "ttsText": "Suku Kembung Wa",
+      "kombinasi": "᭄ᬯ",
+      "induk": "wa",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Pangangge Ardasuara Suku Kembung anggen nguripang semivokal W matumpuk.",
+      "contoh": {
+        "kata": "Swasti",
+        "aksara": "ᬲ᭄ᬯᬲ᭄ᬢᬶ"
+      },
+      "latin": "-wa"
+    },
+    {
+      "id": "gantungan_la",
+      "nama": "Gantungan La",
+      "ttsText": "Gantungan La",
+      "kombinasi": "᭄ᬮ",
+      "induk": "la",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Pangangge Ardasuara gantungan La anggen nguripang konsonan L matumpuk.",
+      "contoh": {
+        "kata": "Sukla",
+        "aksara": "ᬲᬸᬓ᭄ᬮ"
+      },
+      "latin": "-la"
+    },
+    {
+      "id": "gantungan_ma",
+      "nama": "Gantungan Ma",
+      "ttsText": "Gantungan Ma",
+      "kombinasi": "᭄ᬫ",
+      "induk": "ma",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Nguripang suara konsonan M matumpuk.",
+      "contoh": {
+        "kata": "Padma",
+        "aksara": "ᬧᬤ᭄ᬫ"
+      },
+      "latin": "-ma"
+    },
+    {
+      "id": "gantungan_ya_nania",
+      "nama": "Gantungan Ya (Nania)",
+      "ttsText": "Nania Ya",
+      "kombinasi": "᭄ᬬ",
+      "induk": "ya",
+      "posisi": "Beten nyambung malengkung",
+      "fungsi": "Pangangge Ardasuara Nania anggen nguripang semivokal Y matumpuk.",
+      "contoh": {
+        "kata": "Satya",
+        "aksara": "ᬲᬢ᭄ᬬ"
+      },
+      "latin": "-ya"
+    },
+    {
+      "id": "gantungan_ha",
+      "nama": "Gantungan Ha",
+      "latin": "-ha",
+      "ttsText": "Gantungan Ha",
+      "kombinasi": "᭄ᬳ",
+      "induk": "ha",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang konsonan H utawi vokal a ring kruna tumpuk.",
+      "contoh": {
+        "kata": "Tanha",
+        "aksara": "ᬢᬦ᭄ᬳ",
+        "kombinasi_gantungan": "ᬦ᭄ᬳ (Nha)"
+      }
+    },
+    {
+      "id": "gantungan_ga",
+      "nama": "Gantungan Ga",
+      "latin": "-ga",
+      "ttsText": "Gantungan Ga",
+      "kombinasi": "᭄ᬕ",
+      "induk": "ga",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang suara konsonan G matumpuk.",
+      "contoh": {
+        "kata": "Gangga",
+        "aksara": "ᬕᬗ᭄ᬕ"
+      }
+    },
+    {
+      "id": "gantungan_ba",
+      "nama": "Gantungan Ba",
+      "latin": "-ba",
+      "ttsText": "Gantungan Ba",
+      "kombinasi": "᭄ᬩ",
+      "induk": "ba",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang suara konsonan B matumpuk.",
+      "contoh": {
+        "kata": "Amba",
+        "aksara": "ᬳᬫ᭄ᬩ",
+        "kombinasi_gantungan": "ᬫ᭄ᬩ (Mba)"
+      }
+    },
+    {
+      "id": "gantungan_nga",
+      "nama": "Gantungan Nga",
+      "latin": "-nga",
+      "ttsText": "Gantungan Nga",
+      "kombinasi": "᭄ᬗ",
+      "induk": "nga",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang suara konsonan sengau Ng matumpuk.",
+      "contoh": {
+        "kata": "Kanggo",
+        "aksara": "ᬓᬗ᭄ᬕᭀ",
+        "kombinasi_gantungan": "ᬗ᭄ᬕ (Nga kagantungin Ga)"
+      }
+    },
+    {
+      "id": "gantungan_ja",
+      "nama": "Gantungan Ja",
+      "latin": "-ja",
+      "ttsText": "Gantungan Ja",
+      "kombinasi": "᭄ᬚ",
+      "induk": "ja",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang suara konsonan J matumpuk.",
+      "contoh": {
+        "kata": "Panja",
+        "aksara": "ᬧᬜ᭄ᬚ",
+        "kombinasi_gantungan": "ᬜ᭄ᬚ (Nyja)"
+      }
+    },
+    {
+      "id": "gantungan_nya",
+      "nama": "Gantungan Nya",
+      "latin": "-nya",
+      "ttsText": "Gantungan Nya",
+      "kombinasi": "᭄ᬜ",
+      "induk": "nya",
+      "posisi": "Beten aksara induk",
+      "fungsi": "Mademang vokal /a/ aksara sadurungnyane miwah nguripang suara konsonan Ny matumpuk.",
+      "contoh": {
+        "kata": "Punya",
+        "aksara": "ᬧᬸᬦ᭄ᬜ",
+        "kombinasi_gantungan": "ᬦ᭄ᬜ (Nnya)"
+      }
+    }
+  ],
+  "gempelan": [
+    {
+      "id": "gempelan_sa",
+      "nama": "Gempelan Sa",
+      "ttsText": "Gempelan Sa",
+      "kombinasi": "᭄ᬲ",
+      "induk": "sa",
+      "posisi": "Samping tengen aksara induk",
+      "aturanKhusus": "Aksara Sa nenten dados magantung ring sor, nanging wajib ngempel jegeg ring sisi tengen aksara sane kapademang.",
+      "contoh": {
+        "kata": "Paksi",
+        "aksara": "ᬧᬓ᭄ᬲᬶ"
+      },
+      "latin": "-sa"
+    },
+    {
+      "id": "gempelan_pa",
+      "nama": "Gempelan Pa",
+      "ttsText": "Gempelan Pa",
+      "kombinasi": "᭄ᬧ",
+      "induk": "pa",
+      "posisi": "Samping tengen aksara induk",
+      "aturanKhusus": "Aksara Pa kapasang ngempel ring sisi tengen aksara induk sane kapademang.",
+      "contoh": {
+        "kata": "Sampi",
+        "aksara": "ᬲᬫ᭄ᬧᬶ"
+      },
+      "latin": "-pa"
+    }
+  ],
+  "pangangge": [
+    {
+      "id": "tedung",
+      "nama": "Tedung",
+      "ttsText": "Tedung",
+      "unicode": "ᬵ",
+      "hex": "U+1B35",
+      "jenis": "Pangangge Suara",
+      "posisi": "Tengen aksara",
+      "bunyi": "Ngendukang utawi panjangang suara vokal a dados ā (dirga).",
+      "contoh": {
+        "kata": "Dāsa",
+        "aksara": "ᬤᬵᬲ"
+      },
+      "latin": "-a"
+    },
+    {
+      "id": "ulu",
+      "nama": "Ulu",
+      "ttsText": "Ulu",
+      "unicode": "ᬶ",
+      "hex": "U+1B36",
+      "jenis": "Pangangge Suara",
+      "posisi": "Baduur aksara",
+      "bunyi": "Ngentosin suara dasar 'a' dados suara vokal 'i'.",
+      "contoh": {
+        "kata": "Giri",
+        "aksara": "ᬕᬶᬭᬶ"
+      },
+      "latin": "-i"
+    },
+    {
+      "id": "suku",
+      "nama": "Suku",
+      "ttsText": "Suku",
+      "unicode": "ᬸ",
+      "hex": "U+1B38",
+      "jenis": "Pangangge Suara",
+      "posisi": "Beten aksara",
+      "bunyi": "Ngentosin suara dasar 'a' dados suara vokal 'u'.",
+      "contoh": {
+        "kata": "Pura",
+        "aksara": "ᬧᬸᬭ"
+      },
+      "latin": "-u"
+    },
+    {
+      "id": "taling",
+      "nama": "Taling",
+      "ttsText": "Taling",
+      "unicode": "ᬾ",
+      "hex": "U+1B3E",
+      "jenis": "Pangangge Suara",
+      "posisi": "Kiwa aksara",
+      "bunyi": "Ngentosin suara dasar 'a' dados suara vokal 'e' (taling).",
+      "contoh": {
+        "kata": "Weda",
+        "aksara": "ᬯᬾᬤ"
+      },
+      "latin": "-e"
+    },
+    {
+      "id": "pepet",
+      "nama": "Pepet",
+      "ttsText": "Pepet",
+      "unicode": "ᭂ",
+      "hex": "U+1B42",
+      "jenis": "Pangangge Suara",
+      "posisi": "Baduur aksara",
+      "bunyi": "Ngentosin suara dasar 'a' dados suara vokal 'ě' (pepet).",
+      "contoh": {
+        "kata": "Semeng",
+        "aksara": "ᬲᭂᬫᭂᬂ"
+      },
+      "latin": "-ě"
+    },
+    {
+      "id": "surang",
+      "nama": "Surang",
+      "ttsText": "Surang",
+      "unicode": "ᬃ",
+      "hex": "U+1B03",
+      "jenis": "Pangangge Tengenan",
+      "posisi": "Baduur aksara",
+      "bunyi": "Panyineb kecap antuk suara konsonan '-r' ring pungkuran kecap.",
+      "contoh": {
+        "kata": "Sekar",
+        "aksara": "ᬲᭂᬓᬃ"
+      },
+      "latin": "-r"
+    },
+    {
+      "id": "cecek",
+      "nama": "Cecek",
+      "ttsText": "Cecek",
+      "unicode": "ᬂ",
+      "hex": "U+1B02",
+      "jenis": "Pangangge Tengenan",
+      "posisi": "Baduur aksara",
+      "bunyi": "Panyineb kecap antuk suara sengau '-ng' ring pungkuran kecap.",
+      "contoh": {
+        "kata": "Pucung",
+        "aksara": "ᬧᬸᬘᬸᬂ"
+      },
+      "latin": "-ng"
+    },
+    {
+      "id": "bisah",
+      "nama": "Bisah",
+      "ttsText": "Bisah",
+      "unicode": "ᬄ",
+      "hex": "U+1B04",
+      "jenis": "Pangangge Tengenan",
+      "posisi": "Tengen aksara",
+      "bunyi": "Panyineb kecap antuk suara '-h' ring pungkuran kruna.",
+      "contoh": {
+        "kata": "Umah",
+        "aksara": "ᬳᬸᬫᬄ"
+      },
+      "latin": "-h"
+    },
+    {
+      "id": "adeg_adeg",
+      "nama": "Adeg-adeg",
+      "ttsText": "Adeg-adeg",
+      "unicode": "᭄",
+      "hex": "U+1B44",
+      "jenis": "Pangangge Tengenan",
+      "posisi": "Tengen aksara",
+      "bunyi": "Mademang suara vokal 'a' ring pungkuran kruna utawi lengkara.",
+      "contoh": {
+        "kata": "Budal",
+        "aksara": "ᬩᬸᬤᬮ᭄"
+      },
+      "latin": "/"
+    },
+    {
+      "id": "taling_tedong",
+      "nama": "Taling Tedong",
+      "latin": "-o",
+      "ttsText": "Taling Tedong",
+      "unicode": "ᭀ",
+      "hex": "U+1B40",
+      "jenis": "Pangangge Suara",
+      "posisi": "Kiwa & Tengen aksara",
+      "bunyi": "Ngentosin suara dasar a dados suara vokal o.",
+      "contoh": {
+        "kata": "Kopi",
+        "aksara": "ᬓᭀᬧᬶ"
+      }
+    }
+  ],
+  "dailyQuests": [
+    {
+      "id": "quest_wreastra_1",
+      "judul": "Tatasang 3 Aksara Wreastra",
+      "deskripsi": "Ungkab miwah pirengang suaran 3 aksara anyar ring cakepan Wreastra.",
+      "target": 3,
+      "xp": 50,
+      "tipe": "study"
+    },
+    {
+      "id": "quest_quiz_1",
+      "judul": "Cawis Becat 5 Aksara",
+      "deskripsi": "Puputang 1 sesi pasanggihan kuis antuk katatasan (akurasi) pinih kidik 80%.",
+      "target": 5,
+      "xp": 75,
+      "tipe": "quiz"
+    },
+    {
+      "id": "quest_gantungan_1",
+      "judul": "Sliksik Pasang Gantungan",
+      "deskripsi": "Pelajahin uger-uger genah Gantungan Guwung, Nania, utawi gantungan tiosan.",
+      "target": 2,
+      "xp": 60,
+      "tipe": "study"
+    }
+  ]
+}

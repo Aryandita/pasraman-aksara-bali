@@ -1,0 +1,88 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgTeak" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#442719" />
+      <stop offset="52%" stop-color="#24130B" />
+      <stop offset="100%" stop-color="#120804" />
+    </radialGradient>
+
+    <radialGradient id="innerGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#F5B83D" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#A86414" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#120804" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="pradaGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7C8" />
+      <stop offset="28%" stop-color="#F6CE58" />
+      <stop offset="68%" stop-color="#CF8B17" />
+      <stop offset="100%" stop-color="#965B07" />
+    </linearGradient>
+
+    <linearGradient id="ringGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEBA0" />
+      <stop offset="50%" stop-color="#DDA026" />
+      <stop offset="100%" stop-color="#8A5409" />
+    </linearGradient>
+
+    <filter id="glyphShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#090402" flood-opacity="0.78" />
+    </filter>
+
+    <filter id="softOrnamentShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#090402" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Full-bleed background -->
+  <rect width="100%" height="100%" fill="url(#bgTeak)" />
+  <rect width="100%" height="100%" fill="url(#innerGlow)" />
+
+  <!-- Subtle outer framing rings (safe-zone friendly) -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="url(#ringGold)" stroke-width="1.5" stroke-opacity="0.28" />
+  <circle cx="256" cy="256" r="190" fill="#1A0E08" fill-opacity="0.52" stroke="url(#ringGold)" stroke-width="3" />
+  <circle cx="256" cy="256" r="181" fill="none" stroke="#FFE794" stroke-width="1" stroke-opacity="0.26" />
+
+  <!-- 8 minimalist Balinese diamond ornaments along the ring -->
+  <g fill="url(#pradaGold)" opacity="0.9">
+    <g transform="translate(256,256)">
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(45)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(90)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(135)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(180)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(225)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(270)" />
+      <polygon points="0,-196 5,-190 0,-184 -5,-190" transform="rotate(315)" />
+    </g>
+  </g>
+
+  <!-- Minimalist 3-petal lotus crown above Aksara Ha -->
+  <g transform="translate(256,125)" fill="url(#pradaGold)" filter="url(#softOrnamentShadow)">
+    <path d="M 0,-19 C 7,-10 7,2 0,9 C -7,2 -7,-10 0,-19 Z" />
+    <path d="M -5,8 C -15,5 -22,-3 -24,-12 C -14,-10 -7,-3 -5,8 Z" opacity="0.88" />
+    <path d="M 5,8 C 15,5 22,-3 24,-12 C 14,-10 7,-3 5,8 Z" opacity="0.88" />
+    <circle cx="0" cy="14" r="2.6" />
+  </g>
+
+  <!-- Authentic Balinese Aksara Ha (U+1B33) -->
+  <g transform="translate(107.5, 166) scale(0.305)" filter="url(#glyphShadow)">
+    <path
+      d="M0 209 Q0 102 40.5 51 Q81 0 148 0 Q184 0 210.5 11.5 Q237 23 247 42 Q210 136 190 221.5 Q170 307 170 360 Q170 415 187 441.5 Q204 468 227.5 476 Q251 484 269 484 Q337 484 365.5 443.5 Q394 403 394 324 L394 161 Q394 76 436.5 38 Q479 0 546 0 Q605 0 646.5 27 Q688 54 709 103 L709 10 L823 10 Q974 10 974 160 L974 546 L893 546 L893 158 Q893 80 819 80 L777 80 L777 546 L696 546 L696 264 Q696 216 678.5 172 Q661 128 629 100 Q597 72 553 72 Q518 72 495.5 93 Q473 114 473 159 L473 334 Q473 442 420.5 499 Q368 556 267 556 Q226 556 184.5 539.5 Q143 523 115.5 482 Q88 441 88 367 Q88 312 106.5 233 Q125 154 161 70 Q154 68 145 68 Q110 68 89 107 Q68 146 57 214 L0 209 Z"
+      fill="url(#pradaGold)"
+      stroke="#5C3405"
+      stroke-width="8"
+      stroke-linejoin="round"
+      paint-order="stroke fill"
+    />
+  </g>
+
+  <!-- Sleek Pengrupak-inspired ornamental divider below -->
+  <g transform="translate(256,374)" filter="url(#softOrnamentShadow)">
+    <line x1="-88" y1="0" x2="-22" y2="0" stroke="url(#ringGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+    <line x1="22" y1="0" x2="88" y2="0" stroke="url(#ringGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />
+    <polygon points="0,-7 9,0 0,7 -9,0" fill="url(#pradaGold)" />
+    <circle cx="-98" cy="0" r="3" fill="url(#pradaGold)" opacity="0.85" />
+    <circle cx="98" cy="0" r="3" fill="url(#pradaGold)" opacity="0.85" />
+  </g>
+</svg>

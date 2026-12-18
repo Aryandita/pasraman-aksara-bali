@@ -1,0 +1,832 @@
+{
+  "version": "1.0.0",
+  "name": "Silabus Papelajahan Basa Bali Dasar",
+  "deskripsi": "Kurikulum dasar basa Bali sane nyakup tata krama panyapa, kulawarga, angga sarira, kruna padinan, wilangan, miwah Sor Singgih Basa Bali.",
+  "units": [
+    {
+      "id": "unit_1",
+      "unitNumber": 1,
+      "title": "Panyapa miwah Tata Krama",
+      "subtitle": "Tuntunan panyapa luhur, suksma mewali, miwah tata krama mabasa Bali",
+      "category": "greetings",
+      "icon": "🙏",
+      "xpReward": 100,
+      "description": "Malajah panyapa sane patut manut galah miwah kasujatianing tata krama krama Bali.",
+      "items": [
+        {
+          "id": "panyapa_om_swastyastu",
+          "term": "Om Swastyastu",
+          "aksara": "ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ",
+          "ipa": "[om swastjastu]",
+          "level": "Luhur",
+          "arti": "Semoga ada dalam keadaan selamat dan bahagia atas anugerah Sang Hyang Widhi Wasa",
+          "tegesBali": "Salam panyanggra luhur umat Hindu miwah krama Bali nglungsur karahayuan ring Ida Sang Hyang Widhi.",
+          "usageRule": "Kaanggen rikalaning muka pabligbagan, matemu sareng kanca, utawi ring parikrama resmi.",
+          "contoh": {
+            "lengkara": "Om Swastyastu Semeton, durusang ngranjing.",
+            "aksara": "ᬒᬁ ᬲ᭄ᬯᬲ᭄ᬢ᭄ᬬᬲ᭄ᬢᬸ ᬲᭂᬫᭂᬢᭀᬦ᭄, ᬤᬸᬭᬸᬲᬂ ᬗ᭄ᬭᬜ᭄ᬚᬶᬂ.",
+            "arti": "Om Swastyastu Saudara, silakan masuk."
+          }
+        },
+        {
+          "id": "panyapa_rahajeng_semeng",
+          "term": "Rahajeng Semeng",
+          "aksara": "ᬭᬳᬚᭂᬂ ᬲᭂᬫᭂᬂ",
+          "ipa": "[rahad͡ʒəŋ səməŋ]",
+          "level": "Alus Madia",
+          "arti": "Selamat pagi",
+          "tegesBali": "Salam rahayu rikala galah semeng mamargi saking jam 06.00 ngantos 11.00 WITA.",
+          "usageRule": "Kaanggen nyapa anak rikala semengan sadurung tengai.",
+          "contoh": {
+            "lengkara": "Rahajeng semeng Guru, tiang jagi malajah.",
+            "aksara": "ᬭᬳᬚᭂᬂ ᬲᭂᬫᭂᬂ ᬕᬸᬭᬸ, ᬢᬶᬬᬂ ᬚᬕᬶ ᬫᬮᬚᬄ.",
+            "arti": "Selamat pagi Guru, saya hendak belajar."
+          }
+        },
+        {
+          "id": "panyapa_rahajeng_tengai",
+          "term": "Rahajeng Tengai",
+          "aksara": "ᬭᬳᬚᭂᬂ ᬢᭂᬗᬳᬶ",
+          "ipa": "[rahad͡ʒəŋ təŋai]",
+          "level": "Alus Madia",
+          "arti": "Selamat siang",
+          "tegesBali": "Salam rahayu rikala surya sampun ring baduur (11.00 ngantos 15.00 WITA).",
+          "usageRule": "Kaanggen rikala galah tengai sangkaning panes ai.",
+          "contoh": {
+            "lengkara": "Rahajeng tengai Mbok, sampun ngajeng?",
+            "aksara": "ᬭᬳᬚᭂᬂ ᬢᭂᬗᬳᬶ ᬫ᭄ᬩᭀᬓ᭄, ᬲᬫ᭄ᬧᬸᬦ᭄ ᬗᬚᭂᬂ?",
+            "arti": "Selamat siang Kak, sudah makan?"
+          }
+        },
+        {
+          "id": "panyapa_rahajeng_sande",
+          "term": "Rahajeng Sande",
+          "aksara": "ᬭᬳᬚᭂᬂ ᬲᬦ᭄ᬤᬾ",
+          "ipa": "[rahad͡ʒəŋ sande]",
+          "level": "Alus Madia",
+          "arti": "Selamat sore",
+          "tegesBali": "Salam rahayu rikala surya sampun lungsur (15.00 ngantos 18.30 WITA). Kabaos taler Rahajeng Sanja.",
+          "usageRule": "Kaanggen rikala galah sanja sadurung sandikala.",
+          "contoh": {
+            "lengkara": "Rahajeng sande Ajik, sampun mantuk?",
+            "aksara": "ᬭᬳᬚᭂᬂ ᬲᬦ᭄ᬤᬾ ᬳᬚᬶᬓ᭄, ᬲᬫ᭄ᬧᬸᬦ᭄ ᬫᬦ᭄ᬢᬸᬓ᭄?",
+            "arti": "Selamat sore Ayah, sudah pulang?"
+          }
+        },
+        {
+          "id": "panyapa_rahajeng_wengi",
+          "term": "Rahajeng Wengi",
+          "aksara": "ᬭᬳᬚᭂᬂ ᬯᭂᬗᬶ",
+          "ipa": "[rahad͡ʒəŋ wəŋi]",
+          "level": "Alus Madia",
+          "arti": "Selamat malam",
+          "tegesBali": "Salam rahayu rikala peteng (18.30 WITA ngantos wengi).",
+          "usageRule": "Kaanggen rikala peteng sadurung masare utawi rikala matemu wengi.",
+          "contoh": {
+            "lengkara": "Rahajeng wengi Niang, durusang masare.",
+            "aksara": "ᬭᬳᬚᭂᬂ ᬯᭂᬗᬶ ᬦᬶᬬᬂ, ᬤᬸᬭᬸᬲᬂ ᬫᬲᬭᬾ.",
+            "arti": "Selamat malam Nenek, silakan beristirahat tidur."
+          }
+        },
+        {
+          "id": "panyapa_matur_suksma",
+          "term": "Matur Suksma",
+          "aksara": "ᬫᬢᬸᬃ ᬲᬸᬓ᭄ᬲ᭄ᬫ",
+          "ipa": "[matur suksmə]",
+          "level": "Alus",
+          "arti": "Terima kasih banyak (rasa hormat luhur)",
+          "tegesBali": "Ngaturang rasa kalulutan keneh santukan sampun katulungin.",
+          "usageRule": "Kaanggen ngaturang suksma majeng sapasira ugi.",
+          "contoh": {
+            "lengkara": "Matur suksma antuk paica puniki.",
+            "aksara": "ᬫᬢᬸᬃ ᬲᬸᬓ᭄ᬲ᭄ᬫ ᬳᬦ᭄ᬢᬸᬓ᭄ ᬧᬳᬶᬘ ᬧᬸᬦᬶᬓᬶ.",
+            "arti": "Terima kasih atas pemberian berharga ini."
+          }
+        },
+        {
+          "id": "panyapa_suksma_mewali",
+          "term": "Suksma Mewali",
+          "aksara": "ᬲᬸᬓ᭄ᬲ᭄ᬫ ᬫᬾᬯᬮᬶ",
+          "ipa": "[suksmə mewali]",
+          "level": "Alus Madia",
+          "arti": "Terima kasih kembali / Sama-sama",
+          "tegesBali": "Panyawis santun majeng anak sane ngaturang matur suksma.",
+          "usageRule": "Kaanggen nyawis kruna matur suksma.",
+          "contoh": {
+            "lengkara": "Suksma mewali Semeton, dumogi sami rahayu.",
+            "aksara": "ᬲᬸᬓ᭄ᬲ᭄ᬫ ᬫᬾᬯᬮᬶ ᬲᭂᬫᭂᬢᭀᬦ᭄, ᬤᬸᬫᭀᬕᬶ ᬲᬫᬶ ᬭᬳᬬᬸ.",
+            "arti": "Terima kasih kembali Saudara, semoga senantiasa rahayu."
+          }
+        },
+        {
+          "id": "panyapa_kenken_kabare",
+          "term": "Kenken Kabare?",
+          "aksara": "ᬓᬾᬦ᭄ᬓᬾᬦ᭄ ᬓᬩᬭᬾ?",
+          "ipa": "[kɛnkɛn kabarɛ]",
+          "level": "Andap",
+          "arti": "Bagaimana kabarmu?",
+          "tegesBali": "Pitaken nlatarang indik kahanan bayu miwah keneh anak sane kaajak mabaos.",
+          "usageRule": "Kaanggen sesama timpal raket utawi anak sane yusane andapan.",
+          "contoh": {
+            "lengkara": "Kenken kabare Beli? Suba suud magawe?",
+            "aksara": "ᬓᬾᬦ᭄ᬓᬾᬦ᭄ ᬓᬩᬭᬾ ᬩᭂᬮᬶ? ᬲᬸᬩ ᬲᬸᬳᬸᬤ᭄ ᬫᬕᬯᬾ?",
+            "arti": "Bagaimana kabarmu Kak? Sudah selesai bekerja?"
+          }
+        },
+        {
+          "id": "panyapa_becik_becik_kemanten",
+          "term": "Becik-becik Kemanten",
+          "aksara": "ᬩᭂᬘᬶᬓ᭄ᬩᭂᬘᬶᬓ᭄ ᬓᭂᬫᬦ᭄ᬢᭂᬦ᭄",
+          "ipa": "[bət͡ʃik bət͡ʃik kəmanten]",
+          "level": "Alus Madia",
+          "arti": "Baik-baik saja (sehat sentosa)",
+          "tegesBali": "Nyawis pitaken gatra antuk rasa bagia miwah seger oger.",
+          "usageRule": "Panyawis resmi utawi santun majeng pitaken kabar.",
+          "contoh": {
+            "lengkara": "Titiang becik-becik kemanten iriki.",
+            "aksara": "ᬢᬶᬢᬶᬬᬂ ᬩᭂᬘᬶᬓ᭄ᬩᭂᬘᬶᬓ᭄ ᬓᭂᬫᬦ᭄ᬢᭂᬦ᭄ ᬳᬶᬭᬶᬓᬶ.",
+            "arti": "Saya baik-baik saja di sini."
+          }
+        },
+        {
+          "id": "panyapa_nunas_lugra",
+          "term": "Nunas Lugra",
+          "aksara": "ᬦᬸᬦᬲ᭄ ᬮᬸᬕ᭄ᬭ",
+          "ipa": "[nunas luɡrə]",
+          "level": "Alus Sor",
+          "arti": "Mohon izin / permisi",
+          "tegesBali": "Nunas galah utawi pamit majeng sang sane kasungkemin.",
+          "usageRule": "Kaanggen rikala jagi nglangkahi anak tios utawi jagi mamargi.",
+          "contoh": {
+            "lengkara": "Nunas lugra titiang jagi ngunggahang atur.",
+            "aksara": "ᬦᬸᬦᬲ᭄ ᬮᬸᬕ᭄ᬭ ᬢᬶᬢᬶᬬᬂ ᬚᬕᬶ ᬗᬸᬗ᭄ᬕᬳᬂ ᬳᬢᬸᬃ.",
+            "arti": "Mohon izin saya hendak menyampaikan pendapat."
+          }
+        },
+        {
+          "id": "panyapa_om_santih",
+          "term": "Om Santih, Santih, Santih, Om",
+          "aksara": "ᬒᬁ ᬰᬵᬦ᭄ᬢᬶᬄ ᬰᬵᬦ᭄ᬢᬶᬄ ᬰᬵᬦ᭄ᬢᬶᬄ ᬒᬁ",
+          "ipa": "[om ʃanti ʃanti ʃanti om]",
+          "level": "Luhur",
+          "arti": "Semoga damai di hati, damai di dunia, damai senantiasa",
+          "tegesBali": "Panyineb parikrama luhur mangda kasukertan langgeng.",
+          "usageRule": "Kaanggen rikala nyineb rapat, sesuratan, utawi parikrama suci.",
+          "contoh": {
+            "lengkara": "Puput atur titiang, puputang antuk parama santih: Om Santih, Santih, Santih, Om.",
+            "aksara": "ᬧᬸᬧᬸᬢ᭄ ᬳᬢᬸᬃ ᬢᬶᬢᬶᬬᬂ: ᬒᬁ ᬰᬵᬦ᭄ᬢᬶᬄ ᬰᬵᬦ᭄ᬢᬶᬄ ᬰᬵᬦ᭄ᬢᬶᬄ ᬒᬁ.",
+            "arti": "Selesai tutur kata saya: Om Santih, Santih, Santih, Om."
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_2",
+      "unitNumber": 2,
+      "title": "Parikrama Kulawarga miwah Angga Sarira",
+      "subtitle": "Kruna panyama braya, kulawarga, miwah reringgitan angga sarira manusa",
+      "category": "family_body",
+      "icon": "👨‍👩‍👧‍👦",
+      "xpReward": 120,
+      "description": "Nlatarang kruna kulawarga manut Sor Singgih miwah kruna angga sarira saking sirah ngantos cokor.",
+      "items": [
+        {
+          "id": "fam_bapa",
+          "term": "Bapa / Ajik",
+          "aksara": "ᬩᬧ",
+          "aksaraAlus": "ᬳᬚᬶᬓ᭄",
+          "ipa": "[bapə] / [ad͡ʒik]",
+          "level": "Andap / ASI",
+          "arti": "Ayah / Bapak",
+          "tegesBali": "Sang maraga rama sane ngembasang tur miara panak.",
+          "contoh": {
+            "lengkara": "Ajik sampun makolem ring kamar.",
+            "aksara": "ᬳᬚᬶᬓ᭄ ᬲᬫ᭄ᬧᬸᬦ᭄ ᬫᬓᭀᬮᭂᬫ᭄ ᬭᬶᬂ ᬓᬫᬃ.",
+            "arti": "Ayah sudah beristirahat tidur di kamar."
+          }
+        },
+        {
+          "id": "fam_meme",
+          "term": "Mémé / Biang",
+          "aksara": "ᬫᬾᬫᬾ",
+          "aksaraAlus": "ᬩᬶᬬᬂ",
+          "ipa": "[meme] / [bijaŋ]",
+          "level": "Andap / ASI",
+          "arti": "Ibu / Mama",
+          "tegesBali": "Sang maraga rena sane ngembasang i panak antuk kasucian manah.",
+          "contoh": {
+            "lengkara": "Biang sedek ngrateng ring paon.",
+            "aksara": "ᬩᬶᬬᬂ ᬲᭂᬤᭂᬓ᭄ ᬗ᭄ᬭᬢᭂᬂ ᬭᬶᬂ ᬧᬑᬦ᭄.",
+            "arti": "Ibu sedang memasak di dapur."
+          }
+        },
+        {
+          "id": "fam_panak",
+          "term": "Panak / Oka",
+          "aksara": "ᬧᬦᬓ᭄",
+          "aksaraAlus": "ᬑᬓ",
+          "ipa": "[panak] / [okə]",
+          "level": "Andap / ASI",
+          "arti": "Anak kandung",
+          "tegesBali": "Sentana sane kembasang saking kurenan.",
+          "contoh": {
+            "lengkara": "Okan Ida sampun ngranjing ring pasraman.",
+            "aksara": "ᬑᬓᬦ᭄ ᬳᬶᬤ ᬲᬫ᭄ᬧᬸᬦ᭄ ᬗ᭄ᬭᬜ᭄ᬚᬶᬂ ᬭᬶᬂ ᬧᬲ᭄ᬭᬫᬦ᭄.",
+            "arti": "Putra beliau sudah masuk ke pasraman."
+          }
+        },
+        {
+          "id": "fam_pekak",
+          "term": "Pekak / Kaki",
+          "aksara": "ᬧᭂᬓᬓ᭄",
+          "aksaraAlus": "ᬓᬓᬶ",
+          "ipa": "[pəkak] / [kaki]",
+          "level": "Andap / Alus",
+          "arti": "Kakek",
+          "tegesBali": "Bapan bapa utawi bapan mémé.",
+          "contoh": {
+            "lengkara": "Pekak sedek ngwacen lontar ring bale.",
+            "aksara": "ᬧᭂᬓᬓ᭄ ᬲᭂᬤᭂᬓ᭄ ᬗ᭄ᬯᬘᬾᬦ᭄ ᬮᭀᬦ᭄ᬢᬃ ᬭᬶᬂ ᬩᬮᬾ.",
+            "arti": "Kakek sedang membaca lontar di balai."
+          }
+        },
+        {
+          "id": "fam_dadong",
+          "term": "Dadong / Niang",
+          "aksara": "ᬤᬤᭀᬂ",
+          "aksaraAlus": "ᬦᬶᬬᬂ",
+          "ipa": "[dadoŋ] / [niaŋ]",
+          "level": "Andap / Alus",
+          "arti": "Nenek",
+          "tegesBali": "Mémén bapa utawi mémén mémé.",
+          "contoh": {
+            "lengkara": "Niang ngajarin titiang makarya canang.",
+            "aksara": "ᬦᬶᬬᬂ ᬗᬚᬭᬶᬦ᭄ ᬢᬶᬢᬶᬬᬂ ᬫᬓᬃᬬ ᬘᬦᬂ.",
+            "arti": "Nenek mengajari saya membuat canang."
+          }
+        },
+        {
+          "id": "fam_mbok",
+          "term": "Mbok / Embok",
+          "aksara": "ᬫ᭄ᬩᭀᬓ᭄",
+          "aksaraAlus": "ᬫ᭄ᬩᭀᬓ᭄",
+          "ipa": "[mbok]",
+          "level": "Lumrah",
+          "arti": "Kakak perempuan",
+          "tegesBali": "Semeton eluh sane kelihan.",
+          "contoh": {
+            "lengkara": "Mbok nunden meli baas ka peken.",
+            "aksara": "ᬫ᭄ᬩᭀᬓ᭄ ᬦᬸᬦ᭄ᬤᭂᬦ᭄ ᬫᭂᬮᬶ ᬩᬳᬲ᭄ ᬓ ᬧᭂᬓᭂᬦ᭄.",
+            "arti": "Kakak menyuruh membeli beras ke pasar."
+          }
+        },
+        {
+          "id": "fam_beli",
+          "term": "Beli",
+          "aksara": "ᬩᭂᬮᬶ",
+          "aksaraAlus": "ᬩᭂᬮᬶ",
+          "ipa": "[bəli]",
+          "level": "Lumrah",
+          "arti": "Kakak laki-laki",
+          "tegesBali": "Semeton muani sane kelihan.",
+          "contoh": {
+            "lengkara": "Beli mara teka uli carik.",
+            "aksara": "ᬩᭂᬮᬶ ᬫᬭ ᬢᭂᬓ ᬳᬸᬮᬶ ᬘᬭᬶᬓ᭄.",
+            "arti": "Kakak baru saja datang dari sawah."
+          }
+        },
+        {
+          "id": "fam_adi",
+          "term": "Adi / Rai",
+          "aksara": "ᬳᬤᬶ",
+          "aksaraAlus": "ᬭᬳᬶ",
+          "ipa": "[adi] / [rai]",
+          "level": "Andap / ASI",
+          "arti": "Adik",
+          "tegesBali": "Semeton sane anoman.",
+          "contoh": {
+            "lengkara": "Adine suba pules di kamar.",
+            "aksara": "ᬳᬤᬶᬦᬾ ᬲᬸᬩ ᬧᬸᬮᭂᬲ᭄ ᬤᬶ ᬓᬫᬃ.",
+            "arti": "Adik sudah tidur di kamar."
+          }
+        },
+        {
+          "id": "body_sirah",
+          "term": "Sirah / Prabu",
+          "aksara": "ᬲᬶᬭᬄ",
+          "aksaraAlus": "ᬧ᭄ᬭᬩᬸ",
+          "ipa": "[sirah] / [prabu]",
+          "level": "Alus / ASI",
+          "arti": "Kepala",
+          "tegesBali": "Angga sarira pinih baduur genah utak miwah panyingakan.",
+          "contoh": {
+            "lengkara": "Prabun Idane sungkan.",
+            "aksara": "ᬧ᭄ᬭᬩᬸᬦ᭄ ᬳᬶᬤᬦᬾ ᬲᬸᬂᬓᬦ᭄.",
+            "arti": "Kepala beliau sedang sakit."
+          }
+        },
+        {
+          "id": "body_mata",
+          "term": "Panyingakan / Mata",
+          "aksara": "ᬧᬜᬶᬗᬓᬦ᭄",
+          "aksaraAlus": "ᬧᬜᬶᬗᬓᬦ᭄",
+          "ipa": "[paɲiŋakan] / [matə]",
+          "level": "ASI / Andap",
+          "arti": "Mata",
+          "tegesBali": "Angga sarira anggen nureksa tur ngantenang kahanan jagat.",
+          "contoh": {
+            "lengkara": "Panyingakan Idane tatas pisan ngwacen aksara.",
+            "aksara": "ᬧᬜᬶᬗᬓᬦ᭄ ᬳᬶᬤᬦᬾ ᬢᬢᬲ᭄ ᬧᬶᬲᬦ᭄ ᬗ᭄ᬯᬘᬾᬦ᭄ ᬳᬓ᭄ᬱᬭ.",
+            "arti": "Mata beliau sangat tajam membaca aksara."
+          }
+        },
+        {
+          "id": "body_karna",
+          "term": "Karna / Kuping",
+          "aksara": "ᬓᬃᬡ",
+          "aksaraAlus": "ᬓᬃᬡ",
+          "ipa": "[karnə] / [kupiŋ]",
+          "level": "ASI / Andap",
+          "arti": "Telinga",
+          "tegesBali": "Angga sarira anggen mirengang suara miwah tetuek baos.",
+          "contoh": {
+            "lengkara": "Karnan Idane nenten mirengang orti punika.",
+            "aksara": "ᬓᬃᬡᬦ᭄ ᬳᬶᬤᬦᬾ ᬦᭂᬦ᭄ᬢᭂᬦ᭄ ᬫᬶᬭᭂᬗᬂ ᬳᭀᬃᬢᬶ ᬧᬸᬦᬶᬓ.",
+            "arti": "Telinga beliau tidak mendengar kabar tersebut."
+          }
+        },
+        {
+          "id": "body_cangkem",
+          "term": "Cangkem",
+          "aksara": "ᬘᬂᬓᭂᬫ᭄",
+          "aksaraAlus": "ᬘᬂᬓᭂᬫ᭄",
+          "ipa": "[t͡ʃaŋkəm]",
+          "level": "Alus",
+          "arti": "Mulut",
+          "tegesBali": "Angga anggen mabaos miwah ngajeng.",
+          "contoh": {
+            "lengkara": "Jaga cangkeme mangda nenten ngwetuang baos corah.",
+            "aksara": "ᬚᬕ ᬘᬂᬓᭂᬫᬾ ᬫᬂᬤ ᬦᭂᬦ᭄ᬢᭂᬦ᭄ ᬗ᭄ᬯᭂᬢᬸᬯᬂ ᬩᬑᬲ᭄ ᬘᭀᬭᬄ.",
+            "arti": "Jaga tutur mulut agar tidak mengeluarkan kata-kata tercela."
+          }
+        },
+        {
+          "id": "body_lima",
+          "term": "Lima / Tangan",
+          "aksara": "ᬮᬶᬫ",
+          "aksaraAlus": "ᬢᬗᬦ᭄",
+          "ipa": "[limə] / [taŋan]",
+          "level": "Andap / ASI",
+          "arti": "Tangan",
+          "tegesBali": "Angga sarira anggen makarya, nyurat lontar, miwah ngaturang banten.",
+          "contoh": {
+            "lengkara": "Tangan Idane ngrangsuk bungkung mas.",
+            "aksara": "ᬢᬗᬦ᭄ ᬳᬶᬤᬦᬾ ᬗ᭄ᬭᬂᬲᬸᬓ᭄ ᬩᬸᬂᬓᬸᬂ ᬫᬲ᭄.",
+            "arti": "Tangan beliau mengenakan cincin emas."
+          }
+        },
+        {
+          "id": "body_cokor",
+          "term": "Bitis / Cokor",
+          "aksara": "ᬩᬶᬢᬶᬲ᭄",
+          "aksaraAlus": "ᬘᭀᬓᭀᬃ",
+          "ipa": "[bitis] / [t͡ʃokor]",
+          "level": "Andap / ASI",
+          "arti": "Kaki",
+          "tegesBali": "Angga panyangga raga anggen mamargi.",
+          "contoh": {
+            "lengkara": "Cokor Idane katur toya suci.",
+            "aksara": "ᬘᭀᬓᭀᬃ ᬳᬶᬤᬦᬾ ᬓᬢᬸᬃ ᬢᭀᬬ ᬲᬸᬘᬶ.",
+            "arti": "Kaki beliau dibasuh dengan air suci."
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_3",
+      "unitNumber": 3,
+      "title": "Kosakata Rahina miwah Wilangan",
+      "subtitle": "Kruna kria padinan, genah ring palemahan, miwah tata wilangan 1 ngantos 1000",
+      "category": "daily_vocabulary",
+      "icon": "☀️",
+      "xpReward": 150,
+      "description": "Kosakata padinan indik pakaryan, genah alam, miwah wilangan Bali saking Siki ngantos Siu.",
+      "verbs": [
+        {
+          "concept": "Makan",
+          "levels": {
+            "ASI": {
+              "term": "Marayunan",
+              "aksara": "ᬫᬭᬬᬸᬦᬦ᭄",
+              "usage": "Kaanggen majeng sulinggih utawi sang kasinggihang."
+            },
+            "ASO": {
+              "term": "Neda / Ngajeng",
+              "aksara": "ᬦᭂᬤ / ᬗᬚᭂᬂ",
+              "usage": "Kaanggen majeng raga pedidi rikala mabaos sareng sang luhur."
+            },
+            "Andap": {
+              "term": "Madaar",
+              "aksara": "ᬫᬤᬳᬃ",
+              "usage": "Kaanggen sesama timpal raket."
+            }
+          }
+        },
+        {
+          "concept": "Minum",
+          "levels": {
+            "ASI": {
+              "term": "Ngunggahang Toya",
+              "aksara": "ᬗᬸᬗ᭄ᬕᬳᬂ ᬢᭀᬬ",
+              "usage": "Majeng sulinggih."
+            },
+            "Alus": {
+              "term": "Nginum",
+              "aksara": "ᬗᬶᬦᬸᬫ᭄",
+              "usage": "Alus umum."
+            },
+            "Andap": {
+              "term": "Ngombe",
+              "aksara": "ᬗᭀᬫ᭄ᬩᬾ",
+              "usage": "Lumrah akrab."
+            }
+          }
+        },
+        {
+          "concept": "Tidur",
+          "levels": {
+            "ASI": {
+              "term": "Makolem",
+              "aksara": "ᬫᬓᭀᬮᭂᬫ᭄",
+              "usage": "Kaanggen nyihnayang sang sane kasinggihang."
+            },
+            "Kosakata": {
+              "term": "Sirep",
+              "aksara": "ᬲᬶᬭᭂᬧ᭄",
+              "usage": "Bentuk lain untuk menyatakan tidur."
+            },
+            "Kasar": {
+              "term": "Pules",
+              "aksara": "ᬧᬸᬮᭂᬲ᭄",
+              "usage": "Kruna kasar. Uratiang sang sane kabaosin miwah kahanan."
+            }
+          }
+        },
+        {
+          "concept": "Berjalan & Berlari",
+          "levels": {
+            "AMI": {
+              "term": "Mamargi",
+              "aksara": "ᬫᬫᬃᬕᬶ",
+              "usage": "Alus Mider. Dados kaanggen nyihnayang raga pedidi utawi anak tiosan."
+            },
+            "Andap_Jalan": {
+              "term": "Majalan",
+              "aksara": "ᬫᬚᬮᬦ᭄",
+              "usage": "Berjalan biasa."
+            },
+            "Andap_Lari": {
+              "term": "Melaib",
+              "aksara": "ᬫᭂᬮᬳᬶᬩ᭄",
+              "usage": "Berlari cepat."
+            }
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "place_umah",
+          "term": "Umah / Puri",
+          "aksara": "ᬳᬸᬫᬄ",
+          "aksaraAlus": "ᬧᬸᬭᬶ",
+          "arti": "Rumah / Istana",
+          "contoh": "Puri punika ageng pisan."
+        },
+        {
+          "id": "place_pasih",
+          "term": "Pasih",
+          "aksara": "ᬧᬲᬶᬄ",
+          "arti": "Laut",
+          "contoh": "Nelayan mamargi ka pasih."
+        },
+        {
+          "id": "place_gunung",
+          "term": "Gunung / Giri",
+          "aksara": "ᬕᬸᬦᬸᬂ",
+          "arti": "Gunung",
+          "contoh": "Gunung Agung kalintang suci."
+        },
+        {
+          "id": "place_tukad",
+          "term": "Tukad",
+          "aksara": "ᬢᬸᬓᬤ᭄",
+          "arti": "Sungai",
+          "contoh": "Toyan tukade ening pisan."
+        },
+        {
+          "id": "place_pura",
+          "term": "Pura",
+          "aksara": "ᬧᬸᬭ",
+          "arti": "Tempat Suci Persembahyangan",
+          "contoh": "Krama Bali maturan ring Pura."
+        }
+      ],
+      "numerals": [
+        {
+          "val": 1,
+          "term": "Siki / Besik",
+          "aksara": "᭑",
+          "carik": "᭞᭑᭞"
+        },
+        {
+          "val": 2,
+          "term": "Kalih / Dua",
+          "aksara": "᭒",
+          "carik": "᭞᭒᭞"
+        },
+        {
+          "val": 3,
+          "term": "Tiga / Telu",
+          "aksara": "᭓",
+          "carik": "᭞᭓᭞"
+        },
+        {
+          "val": 4,
+          "term": "Papat",
+          "aksara": "᭔",
+          "carik": "᭞᭔᭞"
+        },
+        {
+          "val": 5,
+          "term": "Lima",
+          "aksara": "᭕",
+          "carik": "᭞᭕᭞"
+        },
+        {
+          "val": 6,
+          "term": "Enem / Nem",
+          "aksara": "᭖",
+          "carik": "᭞᭖᭞"
+        },
+        {
+          "val": 7,
+          "term": "Pitu",
+          "aksara": "᭗",
+          "carik": "᭞᭗᭞"
+        },
+        {
+          "val": 8,
+          "term": "Kutus",
+          "aksara": "᭘",
+          "carik": "᭞᭘᭞"
+        },
+        {
+          "val": 9,
+          "term": "Sia / Sanga",
+          "aksara": "᭙",
+          "carik": "᭞᭙᭞"
+        },
+        {
+          "val": 10,
+          "term": "Dasa",
+          "aksara": "᭑᭐",
+          "carik": "᭞᭑᭐᭞"
+        },
+        {
+          "val": 11,
+          "term": "Solas",
+          "aksara": "᭑᭑",
+          "carik": "᭞᭑᭑᭞"
+        },
+        {
+          "val": 12,
+          "term": "Roras",
+          "aksara": "᭑᭒",
+          "carik": "᭞᭑᭒᭞"
+        },
+        {
+          "val": 13,
+          "term": "Telulas",
+          "aksara": "᭑᭓",
+          "carik": "᭞᭑᭓᭞"
+        },
+        {
+          "val": 14,
+          "term": "Patbelas",
+          "aksara": "᭑᭔",
+          "carik": "᭞᭑᭔᭞"
+        },
+        {
+          "val": 15,
+          "term": "Limolas",
+          "aksara": "᭑᭕",
+          "carik": "᭞᭑᭕᭞"
+        },
+        {
+          "val": 20,
+          "term": "Duang Dasa",
+          "aksara": "᭒᭐",
+          "carik": "᭞᭒᭐᭞"
+        },
+        {
+          "val": 21,
+          "term": "Selikur",
+          "aksara": "᭒᭑",
+          "carik": "᭞᭒᭑᭞"
+        },
+        {
+          "val": 25,
+          "term": "Selaé",
+          "aksara": "᭒᭕",
+          "carik": "᭞᭒᭕᭞"
+        },
+        {
+          "val": 30,
+          "term": "Telung Dasa",
+          "aksara": "᭓᭐",
+          "carik": "᭞᭓᭐᭞"
+        },
+        {
+          "val": 35,
+          "term": "Pasasur",
+          "aksara": "᭓᭕",
+          "carik": "᭞᭓᭕᭞"
+        },
+        {
+          "val": 40,
+          "term": "Petang Dasa",
+          "aksara": "᭔᭐",
+          "carik": "᭞᭔᭐᭞"
+        },
+        {
+          "val": 45,
+          "term": "Setiman",
+          "aksara": "᭔᭕",
+          "carik": "᭞᭔᭕᭞"
+        },
+        {
+          "val": 50,
+          "term": "Séket",
+          "aksara": "᭕᭐",
+          "carik": "᭞᭕᭐᭞"
+        },
+        {
+          "val": 100,
+          "term": "Satus",
+          "aksara": "᭑᭐᭐",
+          "carik": "᭞᭑᭐᭐᭞"
+        },
+        {
+          "val": 150,
+          "term": "Karobelah",
+          "aksara": "᭑᭕᭐",
+          "carik": "᭞᭑᭕᭐᭞"
+        },
+        {
+          "val": 200,
+          "term": "Satak",
+          "aksara": "᭒᭐᭐",
+          "carik": "᭞᭒᭐᭐᭞"
+        },
+        {
+          "val": 400,
+          "term": "Samas",
+          "aksara": "᭔᭐᭐",
+          "carik": "᭞᭔᭐᭐᭞"
+        },
+        {
+          "val": 1000,
+          "term": "Siu",
+          "aksara": "᭑᭐᭐᭐",
+          "carik": "᭞᭑᭐᭐᭐᭞"
+        }
+      ]
+    },
+    {
+      "id": "unit_4",
+      "unitNumber": 4,
+      "title": "Tata Bahasa & Sor Singgih Basa Bali",
+      "subtitle": "Pangenalan Sor Singgih (Anggah Ungguhing Basa)",
+      "category": "grammar_speech_levels",
+      "icon": "⚖️",
+      "xpReward": 200,
+      "description": "Empat contoh tingkat tutur. Pilihan kata mengikuti siapa yang berbicara, siapa lawan bicaranya, siapa yang dibicarakan, dan situasinya.",
+      "levels": [
+        {
+          "code": "ASI",
+          "name": "Basa Alus Singgih",
+          "definisi": "Kruna alus sane kaanggen ngurmati sang sane kabaosang.",
+          "aturanUtama": "Anggen nyebut tindakan utawi keadaan sang sane kasinggihang.",
+          "contohKruna": [
+            "Seda (Meninggal)",
+            "Marayunan (Makan)",
+            "Makolem (Tidur)",
+            "Mantuk (Pulang)"
+          ],
+          "contohLengkara": {
+            "latin": "Ida sampun marayunan.",
+            "aksara": "ᬳᬶᬤ ᬲᬫ᭄ᬧᬸᬦ᭄ ᬫᬭᬬᬸᬦᬦ᭄᭟",
+            "arti": "Beliau sudah makan."
+          }
+        },
+        {
+          "code": "ASO",
+          "name": "Basa Alus Sor",
+          "definisi": "Kruna alus sane kaanggen nyihnayang sikap andap asor rikala mabaosan.",
+          "aturanUtama": "Lumrah kaanggen nyebut raga pedidi rikala mabaos sareng sang sane kasinggihang.",
+          "contohKruna": [
+            "Titiang (Saya)",
+            "Neda / Ngajeng (Makan)",
+            "Nunas (Makan, dalam konteks ini)",
+            "Padem (Meninggal)",
+            "Budal (Pulang)"
+          ],
+          "contohLengkara": {
+            "latin": "Titiang jagi budal.",
+            "aksara": "ᬢᬶᬢᬶᬬᬂ ᬚᬕᬶ ᬩᬸᬤᬮ᭄᭟",
+            "arti": "Saya akan pulang."
+          }
+        },
+        {
+          "code": "AMA",
+          "name": "Basa Alus Madia",
+          "definisi": "Kruna alus sane madue rasa basa madia.",
+          "aturanUtama": "Dados kaanggen ring bebaosan sopan sadina-dina manut kahanan.",
+          "contohKruna": [
+            "Tiang (Saya)",
+            "Niki (Ini)",
+            "Nika (Itu)",
+            "Nggih (Ya)",
+            "Ampun (Sudah)"
+          ],
+          "contohLengkara": {
+            "latin": "Tiang ampun nunas.",
+            "aksara": "ᬢᬶᬬᬂ ᬳᬫ᭄ᬧᬸᬦ᭄ ᬦᬸᬦᬲ᭄᭟",
+            "arti": "Saya sudah makan."
+          }
+        },
+        {
+          "code": "Andap",
+          "name": "Basa Andap / Kepara",
+          "definisi": "Kruna padinan sane lumrah kaanggen sareng timpal sane sampun raket.",
+          "aturanUtama": "Uratiang kaakraban, sang sane kabaosin, miwah kahanan.",
+          "contohKruna": [
+            "Madaar (Makan)",
+            "Lakar (Akan)",
+            "Teka (Datang)",
+            "Umah (Rumah)"
+          ],
+          "contohLengkara": {
+            "latin": "Ia lakar teka.",
+            "aksara": "ᬳᬶᬬ ᬮᬓᬃ ᬢᭂᬓ᭟",
+            "arti": "Dia akan datang."
+          }
+        }
+      ],
+      "syntaxPatterns": {
+        "patternName": "Conto Pola Lengkara Basa Bali",
+        "elements": [
+          {
+            "role": "Jejer",
+            "meaning": "Subjek (Sang utawi barang sane kabaosang)"
+          },
+          {
+            "role": "Carita",
+            "meaning": "Predikat (Bagian sane nerangang subjek)"
+          },
+          {
+            "role": "Penyahcah",
+            "meaning": "Objek (Sang sane kakenenin pakaryan)"
+          },
+          {
+            "role": "Paneges",
+            "meaning": "Keterangan (Genah, galah, piranti)"
+          }
+        ],
+        "exampleSentence": {
+          "latin": "I Bapa mamula padi di carik.",
+          "aksara": "ᬳᬶ ᬩᬧ ᬫᬫᬸᬮ ᬧᬤᬶ ᬤᬶ ᬘᬭᬶᬓ᭄᭟",
+          "breakdown": [
+            {
+              "part": "I Bapa",
+              "role": "Jejer (Subjek)"
+            },
+            {
+              "part": "mamula",
+              "role": "Carita (Predikat)"
+            },
+            {
+              "part": "padi",
+              "role": "Penyahcah (Objek)"
+            },
+            {
+              "part": "di carik",
+              "role": "Paneges (Keterangan Genah)"
+            }
+          ]
+        }
+      },
+      "note": "Dalam percakapan alus, Alus Mider (AMI) dapat dipakai untuk diri sendiri maupun orang lain. Contohnya rauh (datang) dan mamargi (berjalan)."
+    }
+  ]
+}
