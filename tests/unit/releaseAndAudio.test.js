@@ -155,6 +155,10 @@ describe('Release Readiness: Privacy Policy, Firestore Rules, and CI Workflows',
     expect(aabYml).toContain('app-release.aab');
     expect(aabYml).toContain('Pasraman-Aksara-Bali-signed.apk');
     expect(aabYml).toContain('gh release create');
+
+    const pkgPath = path.resolve(process.cwd(), 'package.json');
+    const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
+    expect(pkg.scripts['electron:build']).toContain('--publish never');
   });
 
   it('PWA manifest, service worker, and index.html registration metadata are valid', () => {

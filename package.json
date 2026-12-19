@@ -15,7 +15,7 @@
     "preview": "vite preview",
     "electron:start": "electron .",
     "electron:dir": "vite build && electron-builder --win --dir",
-    "electron:build": "vite build && electron-builder --win",
+    "electron:build": "vite build && electron-builder --win --publish never",
     "cap:sync": "npm run build && npx cap sync",
     "cap:android": "npx cap open android",
     "cap:ios": "npx cap open ios",
