@@ -122,6 +122,25 @@ cd android
 Setelah proses selesai, berkas siap unggah Anda akan berada di:
 📁 `d:\Aplikasi Bali\android\app\build\outputs\bundle\release\app-release.aab`
 
+### Opsi Cloud Build via GitHub Actions (Tanpa Instal Android Studio / JDK Lokal)
+Jika komputer lokal belum terpasang Java (`keytool`) atau Android SDK, gunakan workflow [.github/workflows/android-release-aab.yml](file:///d:/Aplikasi%20Bali/.github/workflows/android-release-aab.yml):
+1. Buat keystore di Google Cloud Shell (atau mesin mana pun dengan JDK):
+   ```bash
+   keytool -genkey -v -keystore pasraman-release-key.jks -alias pasraman-key -keyalg RSA -keysize 2048 -validity 10000
+   base64 -w 0 pasraman-release-key.jks
+   ```
+2. Simpan **GitHub Repository Secrets** (`Settings > Secrets and variables > Actions`):
+   - Wajib untuk signing `.aab`: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
+   - Opsional untuk Firebase & Google Sign-In: `GOOGLE_SERVICES_JSON_BASE64`, `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`, `VITE_GOOGLE_WEB_CLIENT_ID`.
+3. Jalankan workflow **Android Release AAB** melalui tab **Actions** (`workflow_dispatch`, opsional isi `version_code` & `version_name`) atau buat tag git `v1.2.1`.
+4. Unduh artifact `android-release-aab` (`app-release.aab`) lalu unggah ke Google Play Console.
+
+### URL Publik Kebijakan Privasi (GitHub Pages)
+Workflow [.github/workflows/deploy-pages.yml](file:///d:/Aplikasi%20Bali/.github/workflows/deploy-pages.yml) otomatis mempublikasikan Web App (`dist/`) dan halaman Kebijakan Privasi di:
+```
+https://<username>.github.io/<nama-repo>/privacy-policy.html
+```
+
 ---
 
 ## 4. Langkah Pengunggahan ke Google Play Console

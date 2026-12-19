@@ -20,6 +20,7 @@ export default function FirebaseConfigModal({ onClose, onConfigSaved }) {
   const [storageBucket, setStorageBucket] = useState(current.storageBucket || '');
   const [messagingSenderId, setMessagingSenderId] = useState(current.messagingSenderId || '');
   const [appId, setAppId] = useState(current.appId || '');
+  const [webClientId, setWebClientId] = useState(current.webClientId || '');
   const [jsonInput, setJsonInput] = useState('');
   const [mode, setMode] = useState('fields'); // 'fields' | 'json'
   const [message, setMessage] = useState(null);
@@ -45,6 +46,7 @@ export default function FirebaseConfigModal({ onClose, onConfigSaved }) {
       if (parsed.storageBucket) setStorageBucket(parsed.storageBucket);
       if (parsed.messagingSenderId) setMessagingSenderId(parsed.messagingSenderId);
       if (parsed.appId) setAppId(parsed.appId);
+      if (parsed.webClientId) setWebClientId(parsed.webClientId);
 
       setMode('fields');
       setMessage({ type: 'success', text: 'Konfigurasi Firebase berhasil dibaca dari teks JSON!' });
@@ -68,7 +70,8 @@ export default function FirebaseConfigModal({ onClose, onConfigSaved }) {
       projectId: projectId.trim(),
       storageBucket: storageBucket.trim(),
       messagingSenderId: messagingSenderId.trim(),
-      appId: appId.trim()
+      appId: appId.trim(),
+      webClientId: webClientId.trim()
     };
 
     saveCustomFirebaseConfig(newConfig);
@@ -86,6 +89,7 @@ export default function FirebaseConfigModal({ onClose, onConfigSaved }) {
     setStorageBucket('');
     setMessagingSenderId('');
     setAppId('');
+    setWebClientId('');
     setMessage({ type: 'info', text: 'Konfigurasi kasimpen sampun kabersihang (Mawali ka mode lokal).' });
     if (onConfigSaved) onConfigSaved(null);
   };
@@ -201,6 +205,17 @@ export default function FirebaseConfigModal({ onClose, onConfigSaved }) {
                 placeholder="1:123456789:web:abcdef..."
                 value={appId}
                 onChange={(e) => setAppId(e.target.value)}
+              />
+            </div>
+
+            <div className="form-group">
+              <label className="form-label">Google Web Client ID (opsional, untuk Android/iOS):</label>
+              <input
+                type="text"
+                className="form-input"
+                placeholder="123456789012-xxxx.apps.googleusercontent.com"
+                value={webClientId}
+                onChange={(e) => setWebClientId(e.target.value)}
               />
             </div>
 

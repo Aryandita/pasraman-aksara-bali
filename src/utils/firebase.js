@@ -2,10 +2,12 @@
 // Mendukung Google Sign-In, Email/Password, Sinkronisasi Cloud, dan Penghapusan Akun Sesuai Kebijakan Google Play
 
 import { initializeApp, getApps, deleteApp } from 'firebase/app';
+import { Capacitor } from '@capacitor/core';
 import {
   getAuth,
   GoogleAuthProvider,
   signInWithPopup,
+  signInWithCredential,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   signOut,
@@ -23,7 +25,10 @@ export function getFirebaseConfig() {
     if (custom) {
       const parsed = JSON.parse(custom);
       if (parsed.apiKey && parsed.projectId) {
-        return parsed;
+        return {
+          ...parsed,
+          webClientId: parsed.webClientId || import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID || ''
+        };
       }
     }
   } catch {
@@ -36,7 +41,8 @@ export function getFirebaseConfig() {
     projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || '',
     storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || '',
     messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || '',
-    appId: import.meta.env.VITE_FIREBASE_APP_ID || ''
+    appId: import.meta.env.VITE_FIREBASE_APP_ID || '',
+    webClientId: import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID || ''
   };
 }
 
@@ -109,8 +115,12 @@ export function getFirebaseInstances() {
   }
 }
 
+function isElectronFileOrigin() {
+  return typeof window !== 'undefined' && window.location?.protocol === 'file:';
+}
+
 // -------------------------------------------------------------
-// 1. Google Sign-In Nyata (Popup / OAuth)
+// 1. Google Sign-In Nyata (Native Capacitor / Web OAuth Popup)
 // -------------------------------------------------------------
 export async function signInWithGoogleReal() {
   const { auth, db, isReady } = getFirebaseInstances();
@@ -120,12 +130,44 @@ export async function signInWithGoogleReal() {
     );
   }
 
-  const provider = new GoogleAuthProvider();
-  provider.addScope('profile');
-  provider.addScope('email');
-  provider.setCustomParameters({ prompt: 'select_account' });
+  let result;
+  if (Capacitor.isNativePlatform()) {
+    const config = getFirebaseConfig();
+    if (!config.webClientId) {
+      throw new Error(
+        'Google Web Client ID (VITE_GOOGLE_WEB_CLIENT_ID) durung kapasang. Durusang dagingin Web Client ID saking Firebase Console ring file .env utawi menu Setelan Cloud Firebase.'
+      );
+    }
+    const { SocialLogin } = await import('@capgo/capacitor-social-login');
+    await SocialLogin.initialize({
+      google: {
+        webClientId: config.webClientId
+      }
+    });
+    const nativeRes = await SocialLogin.login({
+      provider: 'google',
+      options: {
+        scopes: ['email', 'profile']
+      }
+    });
+    const idToken = nativeRes?.result?.idToken;
+    if (!idToken) {
+      throw new Error('Gagal ngamolihang token Google saking perangkat mobile.');
+    }
+    const credential = GoogleAuthProvider.credential(idToken);
+    result = await signInWithCredential(auth, credential);
+  } else if (isElectronFileOrigin()) {
+    throw new Error(
+      'Google Sign-In popup nenten kadukung ring mode desktop offline (file://). Durusang ngranjing nganggen Email & Kruna Sandi, utawi bukak versi Web / Aplikasi Mobile.'
+    );
+  } else {
+    const provider = new GoogleAuthProvider();
+    provider.addScope('profile');
+    provider.addScope('email');
+    provider.setCustomParameters({ prompt: 'select_account' });
+    result = await signInWithPopup(auth, provider);
+  }
 
-  const result = await signInWithPopup(auth, provider);
   const user = result.user;
 
   // Format profil aplikasi
@@ -231,6 +273,14 @@ export async function loginWithEmailReal(email, password) {
 // 3. Logout Nyata
 // -------------------------------------------------------------
 export async function logoutFromFirebase() {
+  if (Capacitor.isNativePlatform()) {
+    try {
+      const { SocialLogin } = await import('@capgo/capacitor-social-login');
+      await SocialLogin.logout({ provider: 'google' });
+    } catch {
+      // Abaikan jika tidak ada sesi Google native aktif
+    }
+  }
   const { auth } = getFirebaseInstances();
   if (auth && auth.currentUser) {
     await signOut(auth);

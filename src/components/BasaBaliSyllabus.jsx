@@ -40,10 +40,10 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
     }
   };
 
-  const handleSpeak = (text, label) => {
+  const handleSpeak = (text, label, audioId = null) => {
     sound.playTap();
     triggerHaptic('button');
-    sound.speakAksara(text);
+    sound.speakAksara(text, audioId);
     if (onMascotInterject && label) {
       onMascotInterject({
         expr: 'happy',
@@ -211,7 +211,7 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                     type="button"
                     className="card-audio-btn"
                     aria-label={`Pirengang ${item.term}`}
-                    onClick={() => handleSpeak(item.term, item.term)}
+                    onClick={() => handleSpeak(item.term, item.term, item.id)}
                   >
                     🔊
                   </button>
@@ -251,7 +251,7 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                       <button
                         type="button"
                         className="syllabus-mini-audio"
-                        onClick={() => handleSpeak(item.contoh.lengkara, item.contoh.lengkara)}
+                        onClick={() => handleSpeak(item.contoh.lengkara, item.contoh.lengkara, `${item.id}_contoh`)}
                         aria-label={`Pirengang conto ${item.term}`}
                       >
                         🔊 Pirengang
@@ -315,7 +315,13 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                               type="button"
                               className="card-audio-btn"
                               aria-label={`Pirengang ${lvlInfo.term}`}
-                              onClick={() => handleSpeak(lvlInfo.term, lvlInfo.term)}
+                              onClick={() =>
+                                handleSpeak(
+                                  lvlInfo.term,
+                                  lvlInfo.term,
+                                  `unit3_verb_${String(verb.concept || '').toLowerCase().replace(/[^a-z0-9]+/g, '_')}_${lvlKey}`
+                                )
+                              }
                             >
                               🔊
                             </button>
@@ -348,7 +354,7 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                         type="button"
                         className="card-audio-btn"
                         aria-label={`Pirengang ${place.term}`}
-                        onClick={() => handleSpeak(place.term, place.term)}
+                        onClick={() => handleSpeak(place.term, place.term, place.id)}
                       >
                         🔊
                       </button>
@@ -428,7 +434,7 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                         type="button"
                         className="card-audio-btn"
                         aria-label={`Pirengang conto ${lvl.name}`}
-                        onClick={() => handleSpeak(lvl.contohLengkara.latin, lvl.name)}
+                        onClick={() => handleSpeak(lvl.contohLengkara.latin, lvl.name, `unit4_${lvl.code.toLowerCase()}`)}
                       >
                         🔊
                       </button>
@@ -470,7 +476,8 @@ export default function BasaBaliSyllabus({ userData, onMascotInterject }) {
                     onClick={() =>
                       handleSpeak(
                         activeUnit.syntaxPatterns.exampleSentence.latin,
-                        activeUnit.syntaxPatterns.exampleSentence.latin
+                        activeUnit.syntaxPatterns.exampleSentence.latin,
+                        'unit4_syntax'
                       )
                     }
                   >

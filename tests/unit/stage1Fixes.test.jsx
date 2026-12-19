@@ -28,6 +28,7 @@ vi.mock('firebase/auth', () => ({
   getAuth: vi.fn((app) => ({ app })),
   GoogleAuthProvider: vi.fn(),
   signInWithPopup: vi.fn(),
+  signInWithCredential: vi.fn(),
   signInWithEmailAndPassword: vi.fn(),
   createUserWithEmailAndPassword: vi.fn(),
   signOut: vi.fn(),

@@ -10,6 +10,9 @@ class BalineseSoundEngine {
     this.bgmTimer = null;
     this.bgmStep = 0;
     this.bgmVolume = 0.35;
+    this.currentAudio = null;
+    this.audioManifest = null;
+    this.manifestPromise = null;
 
     // Tangga nada pentatonis Bali (Pelog Selisir / Rindik Tiing)
     // Frekuensi dasar (Hz): Ding (C5), Dong (D5), Deng (E5), Dung (G5), Dang (A5)
@@ -224,8 +227,60 @@ class BalineseSoundEngine {
     }, 80);
   }
 
-  // Bersihkan teks dari keterangan dalam kurung agar pelafalan fonetik aksara terdengar alami
-  speakAksara(itemOrText) {
+  async loadAudioManifest() {
+    if (this.audioManifest) return this.audioManifest;
+    if (this.manifestPromise) return this.manifestPromise;
+
+    const fallback = { basePath: './audio/', files: {} };
+    if (typeof fetch !== 'function') {
+      this.audioManifest = fallback;
+      return fallback;
+    }
+
+    this.manifestPromise = fetch('./audio/manifest.json')
+      .then((res) => (res && res.ok ? res.json() : fallback))
+      .then((data) => {
+        const normalized = {
+          basePath: typeof data?.basePath === 'string' ? data.basePath : './audio/',
+          files: data?.files && typeof data.files === 'object' ? data.files : {}
+        };
+        this.audioManifest = normalized;
+        return normalized;
+      })
+      .catch(() => {
+        this.audioManifest = fallback;
+        return fallback;
+      })
+      .finally(() => {
+        this.manifestPromise = null;
+      });
+
+    return this.manifestPromise;
+  }
+
+  setAudioManifestForTesting(manifest) {
+    this.audioManifest = manifest
+      ? {
+          basePath: typeof manifest.basePath === 'string' ? manifest.basePath : './audio/',
+          files: manifest.files && typeof manifest.files === 'object' ? manifest.files : {}
+        }
+      : null;
+    this.manifestPromise = null;
+  }
+
+  stopRecordedAudio() {
+    if (this.currentAudio) {
+      try {
+        this.currentAudio.pause();
+        this.currentAudio.currentTime = 0;
+      } catch {
+        // Ignore pause errors
+      }
+      this.currentAudio = null;
+    }
+  }
+
+  speakWithTts(itemOrText) {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
       const rawText = typeof itemOrText === 'object' && itemOrText !== null
@@ -242,6 +297,50 @@ class BalineseSoundEngine {
       utterance.pitch = 1.0;
       window.speechSynthesis.speak(utterance);
     }
+  }
+
+  // Utamakan rekaman Basa Bali pada manifest audio; fallback otomatis ke Web Speech API
+  speakAksara(itemOrText, audioId = null) {
+    const resolvedId = audioId || (typeof itemOrText === 'object' && itemOrText !== null ? itemOrText.id : null);
+
+    if (this.audioManifest === null && typeof fetch === 'function') {
+      this.loadAudioManifest().catch(() => {});
+    }
+
+    const fileName = resolvedId && this.audioManifest?.files ? this.audioManifest.files[resolvedId] : null;
+    if (fileName && typeof Audio === 'function') {
+      this.stopSpeaking();
+      const basePath = this.audioManifest.basePath || './audio/';
+      const audio = new Audio(`${basePath}${fileName}`);
+      this.currentAudio = audio;
+
+      const fallback = () => {
+        if (this.currentAudio === audio) {
+          this.currentAudio = null;
+          this.speakWithTts(itemOrText);
+        }
+      };
+
+      audio.onended = () => {
+        if (this.currentAudio === audio) {
+          this.currentAudio = null;
+        }
+      };
+      audio.onerror = fallback;
+
+      try {
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(fallback);
+        }
+        return;
+      } catch {
+        fallback();
+        return;
+      }
+    }
+
+    this.speakWithTts(itemOrText);
   }
 
   speakMascot(text, mascotId = 'bagus', onStart = null, onEnd = null) {
@@ -302,6 +401,7 @@ class BalineseSoundEngine {
   }
 
   stopSpeaking() {
+    this.stopRecordedAudio();
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
