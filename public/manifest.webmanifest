@@ -1,0 +1,31 @@
+{
+  "name": "Pasraman Aksara Bali",
+  "short_name": "Aksara Bali",
+  "description": "Aplikasi interaktif malajah nyurat, ngwacen, lan ngerakit Aksara Bali bernuansa lontar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1A0F0A",
+  "theme_color": "#2B1810",
+  "lang": "ban",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

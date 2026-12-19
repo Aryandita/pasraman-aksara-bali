@@ -149,8 +149,32 @@ describe('Release Readiness: Privacy Policy, Firestore Rules, and CI Workflows',
 
     const aabYml = fs.readFileSync(aabPath, 'utf8');
     expect(aabYml).toContain('bundleRelease');
+    expect(aabYml).toContain('assembleRelease');
     expect(aabYml).toContain('ANDROID_KEYSTORE_BASE64');
     expect(aabYml).toContain('GOOGLE_SERVICES_JSON_BASE64');
     expect(aabYml).toContain('app-release.aab');
+    expect(aabYml).toContain('Pasraman-Aksara-Bali-signed.apk');
+    expect(aabYml).toContain('gh release create');
+  });
+
+  it('PWA manifest, service worker, and index.html registration metadata are valid', () => {
+    const manifestPath = path.resolve(process.cwd(), 'public/manifest.webmanifest');
+    const swPath = path.resolve(process.cwd(), 'public/sw.js');
+    const indexPath = path.resolve(process.cwd(), 'index.html');
+
+    expect(fs.existsSync(manifestPath)).toBe(true);
+    expect(fs.existsSync(swPath)).toBe(true);
+
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    expect(manifest.name).toBe('Pasraman Aksara Bali');
+    expect(manifest.display).toBe('standalone');
+    expect(manifest.icons.length).toBeGreaterThanOrEqual(2);
+
+    const sw = fs.readFileSync(swPath, 'utf8');
+    expect(sw).toContain('PRECACHE_URLS');
+    expect(sw).toContain('url.origin !== self.location.origin');
+
+    const html = fs.readFileSync(indexPath, 'utf8');
+    expect(html).toContain('./manifest.webmanifest');
   });
 });
