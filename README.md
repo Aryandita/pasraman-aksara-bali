@@ -35,6 +35,10 @@ Aplikasi mobile interaktif berbasis **React + Vite** anggen malajah nyurat, ngwa
 
 Untuk peninjauan pelafalan, gunakan tombol audio pada keempat kartu Unit 4. Dengarkan terutama perbedaan é dan pepet, bunyi akhir -ng/-h, serta jeda antar kata. Ketepatan pelafalan masih menunggu peninjauan penutur Basa Bali.
 
+## 📸 Pratinjau Aplikasi
+
+![Pratinjau Pasraman Aksara Bali](store-assets/screenshots/preview_showcase_sheet.png)
+
 ## 🚀 Cara Menjalankan
 ```bash
 npm install

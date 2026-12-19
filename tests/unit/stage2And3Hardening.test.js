@@ -13,12 +13,15 @@ import { shouldTriggerReminder } from '../../src/utils/reminderScheduler';
 
 describe('Stage 2 & 3 Hardening: Web Crypto PBKDF2 Password Hashing', () => {
   beforeAll(() => {
+    vi.stubEnv('VITE_FIREBASE_API_KEY', '');
+    vi.stubEnv('VITE_FIREBASE_PROJECT_ID', '');
     if (!globalThis.crypto?.subtle) {
       vi.stubGlobal('crypto', webcrypto);
     }
   });
 
   afterAll(() => {
+    vi.unstubAllEnvs();
     vi.unstubAllGlobals();
   });
 

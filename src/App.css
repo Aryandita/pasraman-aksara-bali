@@ -4965,25 +4965,34 @@
 @media (min-width: 1024px) {
   .draw-view {
     max-width: 1280px;
+    width: 100%;
     margin: 0 auto;
-    padding: 24px;
+    padding: 8px 0;
   }
 
   .studio-split-container {
     display: grid;
-    grid-template-columns: 1fr 380px;
+    grid-template-columns: minmax(0, 1fr) minmax(290px, 340px);
     gap: 24px;
     align-items: start;
+    width: 100%;
   }
 
   .canvas-column {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    min-width: 0;
   }
 
   .canvas-wrapper {
     height: 480px;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .canvas-wrapper canvas {
+    max-width: 100%;
   }
 
   .tools-column {
@@ -4992,6 +5001,13 @@
     gap: 16px;
     position: sticky;
     top: 80px;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 1400px) {
+  .studio-split-container {
+    grid-template-columns: minmax(0, 1fr) 360px;
   }
 }
 
